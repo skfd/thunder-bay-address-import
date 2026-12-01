@@ -23,7 +23,9 @@ closed 2026-11-23 with no objection open; the pilot is being prepared
   2026-11-08 ([`drafts/fwfn-letter.md`](drafts/fwfn-letter.md)) went out
   before it, and the decision does not wait on its answer. The rows already
   sit apart: outside every ward polygon, so `[city] orphan_name` puts them in
-  their own 9 tiles, named "Fort William First Nation". Never run those tiles.
+  their own 9 tiles, named "Fort William First Nation". `config.toml`
+  `[municipality] exclude = ["FWFN"]` also keeps them out of ingest, so
+  running those tiles only makes empty runs.
 - **One wiki proposal.** Its Fort William First Nation section says the
   phase was dropped and why. There is no Canadian OSM precedent for importing
   on reserve land either way (research 2026-11-07, sources in the letter

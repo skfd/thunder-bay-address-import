@@ -83,8 +83,8 @@ Found on the way, and now in the drafts:
 - [x] **12.** The 9 `fort-william-first-nation-*` runs from the baseline were
       deleted the same night (2026-11-08), so the review UI holds no FWFN
       candidate one click from upload. Their numbers are kept in step 4 (361
-      missing, 8 skipped). Never re-run those tiles: FWFN is not imported
-      (2026-11-30).
+      missing, 8 skipped). FWFN is not imported (2026-11-30): re-running
+      those tiles now makes empty runs (step 19).
 
 ## Phase 4 — Outreach (you)
 
@@ -143,10 +143,13 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       Then post [`drafts/forum-pilot-reply.md`](drafts/forum-pilot-reply.md)
       with the changeset id filled in.
 - [ ] **19.** One-week hold. Then ward by ward, one tile per changeset, at most
-      one a minute. **Don't use `run_for_all` as it stands.** It would recreate
-      the 9 `fort-william-first-nation-*` runs, which is what the baseline did,
-      and no engine filter keeps FWFN rows out. Run tiles one by one, or give
-      the engine a municipality exclusion first.
+      one a minute. `run_for_all` is safe for FWFN since 2026-11-30:
+      `[municipality] exclude = ["FWFN"]` in `config.toml` (engine `25ff0812`)
+      keeps every FWFN row out of ingest. It still creates the 9
+      `fort-william-first-nation-*` runs, but they are empty. A throwaway run
+      of one of them ingested 0 candidates and audited
+      `municipality_excluded: 61`, and was deleted. Delete those empty runs
+      if they clutter the run list.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward.
 - [ ] **21.** Watch the forum thread and the account history; answer within a
@@ -155,8 +158,9 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
 ## Phase 6 — Fort William First Nation: dropped
 
 Decided 2026-11-30: Fort William First Nation's 378 addresses are not
-imported. It is our decision, not the Nation's (README, Decisions). Never run
-the 9 `fort-william-first-nation-*` tiles.
+imported. It is our decision, not the Nation's (README, Decisions). The engine
+leaves their rows out at ingest (`[municipality] exclude`, step 19), so the 9
+`fort-william-first-nation-*` tiles only ever make empty runs.
 
 ## Phase 7 — Close and maintain
 
