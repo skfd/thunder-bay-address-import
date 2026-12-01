@@ -111,9 +111,36 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
 
 ## Phase 5 — Production, City only
 
+- [x] **17a.** Pilot prepared (Claude, 2026-11-30):
+      - Review window: the forum thread's 6 posts are all answered, the wiki
+        has no talk page and no edits by others, and the window closed
+        2026-11-23.
+      - `.env.prod`: the same prod OAuth app as Toronto and Guelph, with fresh
+        `FLASK_SECRET_KEY` and `FERNET_KEY`. `tool.db` backed up to
+        `data/thunder-bay/pre-pilot-2026-11-30/`.
+      - OSM extract refreshed to Geofabrik 2026-11-30. The address counts are
+        unchanged since 11-06.
+      - **Pilot = run 123** (`mckellar-sw-sw-ne-batch-2026-11-30`, source
+        snapshot 71, identical to the 11-30 feed). Run 83 (11-08) is
+        superseded and has the same 495 candidates: **don't upload 83.**
+      - 534 McKellar St N (MATCH_FAR) is approved. Its 17 m "match" is
+        node 9912549138, an address copied by accident into a river outline
+        in 2022. Strip that vertex's address tags by hand from `skfd`.
+      - 660 Balmoral is rejected: it is already on the Napa Auto Parts node.
+      - Payload checked (484 approved before spot checks):
+        - every node gets `source:addr=City of Thunder Bay Open Data`;
+        - no `addr:city`, no postcode, no unit;
+        - qualifiers are kept (`320 1/2`, `1023A`);
+        - all 21 street names match an OSM road exactly;
+        - changeset comment and `import_plan` are right.
+      - Live Overpass check of the pilot area at 2026-12-01 03:52 UTC: no
+        address edited since 11-06.
 - [ ] **18.** Day 15 (2026-11-23) or later, with no objection left unanswered: upload the
       pilot tile from `skfd imports` (`run.py --prod`). Stop. Look at it in iD
-      and JOSM, and read the changeset.
+      and JOSM, and read the changeset. Before the upload: click through run
+      123's decisions and approve its 10 spot checks. That covers steps 5–6.
+      Then post [`drafts/forum-pilot-reply.md`](drafts/forum-pilot-reply.md)
+      with the changeset id filled in.
 - [ ] **19.** One-week hold. Then ward by ward, one tile per changeset, at most
       one a minute.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
