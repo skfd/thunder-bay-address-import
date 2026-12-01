@@ -125,7 +125,8 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         superseded and has the same 495 candidates: **don't upload 83.**
       - 534 McKellar St N (MATCH_FAR) is approved. Its 17 m "match" is
         node 9912549138, an address copied by accident into a river outline
-        in 2022. Strip that vertex's address tags by hand from `skfd`.
+        in 2022. Strip that vertex's address tags by hand from `skfd`, **before
+        the pilot upload**. Otherwise the pilot adds a third 534 node.
       - 660 Balmoral is rejected: it is already on the Napa Auto Parts node.
       - Payload checked (484 approved before spot checks):
         - every node gets `source:addr=City of Thunder Bay Open Data`;
@@ -142,7 +143,10 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       Then post [`drafts/forum-pilot-reply.md`](drafts/forum-pilot-reply.md)
       with the changeset id filled in.
 - [ ] **19.** One-week hold. Then ward by ward, one tile per changeset, at most
-      one a minute.
+      one a minute. **Don't use `run_for_all` as it stands.** It would recreate
+      the 9 `fort-william-first-nation-*` runs, which is what the baseline did,
+      and no engine filter keeps FWFN rows out. Run tiles one by one, or give
+      the engine a municipality exclusion first.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward.
 - [ ] **21.** Watch the forum thread and the account history; answer within a

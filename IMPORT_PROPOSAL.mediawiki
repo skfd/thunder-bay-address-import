@@ -80,7 +80,7 @@ Each phase can ship on its own and be reverted on its own.
 
 The City's address layer includes 378 points on Fort William First Nation land, a separate jurisdiction from the City. They have no City parcel number. The City publishes them under the same open licence, so the licence permits importing them. There is no Canadian OSM import precedent we could find either way.
 
-'''We decided on 2026-11-30 not to import them.''' This is our decision. It does not speak for the Nation. A letter went to FWFN Lands & Governance on 2026-11-08; this change does not depend on its answer. No FWFN address is in any changeset of this import. They are kept out by the source's own municipality field (<code>CITY = FWFN</code>), and they sit in their own review tiles outside every ward.
+'''We decided on 2026-11-30 not to import them.''' This is our decision. It does not speak for the Nation. A letter went to FWFN Lands & Governance on 2026-11-08; this change does not depend on its answer. No FWFN address is in any changeset of this import. All 378 sit in their own review tiles outside every ward, and those tiles are not run.
 
 == CanVec interpolation ==
 

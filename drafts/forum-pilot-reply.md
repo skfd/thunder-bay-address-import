@@ -20,5 +20,8 @@ anything else that looks off. @Odological, a ground check of a few
 blocks there would be very welcome.
 
 After the week: the rest of the City, one tile per changeset, ward by
-ward. Nothing on Fort William First Nation land goes up until the Nation
-has answered.
+ward.
+
+One change since the proposal: we've decided not to import the 378
+addresses on Fort William First Nation land at all, whatever the answer to
+our letter. That's our decision, not the Nation's; the wiki page says so.
