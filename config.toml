@@ -70,7 +70,9 @@ policy = "per-door-or-collapse"
 # FWFN addresses are not imported (decided 2026-11-30; README, Decisions).
 # Ingest skips every row whose CITY ([source_fields] municipality) is 'FWFN'
 # and counts them as municipality_excluded in the CANDIDATE_INGESTED audit
-# (engine 25ff0812), so a run of an FWFN tile creates no candidates.
+# (engine 25ff0812), so a run of an FWFN tile creates no candidates. Monthly
+# maintenance leaves FWFN additions and retirements out as well, and
+# /maintenance says how many (engine f8ee200e).
 exclude = ["FWFN"]
 
 [run_defaults]
