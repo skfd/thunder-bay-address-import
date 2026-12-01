@@ -158,6 +158,14 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       `municipality_excluded: 61`, and was deleted. Leave the empty runs be:
       the engine has no single-run delete, and its only helper,
       `delete_all_runs`, wipes every run not yet uploaded, the pilot included.
+      - Two ward tiles reach into the reserve as OSM draws it (relation
+        7596930), because the City's ward lines and OSM's reserve boundary
+        disagree: `westfort-nw-sw-nw` by 0.35 km² (7%) and `westfort-ne-se`
+        by 0.07 km². Checked 2026-12-01 against snapshot 71: no address in
+        either tile is on reserve land (nearest, 1055 Chippewa Rd, is 105 m
+        off it), and no `THUNDER BAY` row anywhere is. Only FWFN rows are,
+        and ingest drops those. No fix needed; recheck only if a later feed
+        puts a City address on reserve land.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward. After the pilot: done 2026-12-01,
       [`tool-db-20261201`](https://github.com/skfd/thunder-bay-address-import/releases/tag/tool-db-20261201)
