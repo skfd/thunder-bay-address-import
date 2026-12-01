@@ -6,8 +6,10 @@ scaffolded 2026-08-16 by the breadth-first onboarding loop (engine
 2026-11-07** — the next city after Toronto and Guelph. **Announced
 2026-11-08**: [wiki proposal](https://wiki.openstreetmap.org/wiki/Thunder_Bay/Address_Import),
 [forum thread](https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917), letter to Fort William First Nation. The review window
-closed 2026-11-23 with no objection open; the pilot is being prepared
-(2026-11-30), no uploads made yet. What to do next, in order:
+closed 2026-11-23 with no objection open. **Pilot uploaded 2026-12-01**:
+[changeset 192690374](https://www.openstreetmap.org/changeset/192690374), 494
+addresses in `mckellar-sw-sw-ne`; a one-week hold runs to 2026-12-08, then
+ward by ward. What to do next, in order:
 [`IMPORT_CHECKLIST.md`](IMPORT_CHECKLIST.md). The texts as sent are in
 [`drafts/`](drafts/).
 

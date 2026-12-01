@@ -1,8 +1,8 @@
-# Forum reply: pilot uploaded (DRAFT, not posted)
+# Forum reply: pilot uploaded (posted 2026-12-01)
 
-Thread: <https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917>.
-**When:** right after the pilot changeset closes (checklist step 18), with
-`{CHANGESET}` filled in. Delete this header before posting.
+Posted as [post 7](https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917/7)
+from `skfd`, with `{COUNT}` = 494 and `{CHANGESET}` = 192690374. The text
+below is the template as drafted.
 
 ---
 

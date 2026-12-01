@@ -136,12 +136,19 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         - changeset comment and `import_plan` are right.
       - Live Overpass check of the pilot area at 2026-12-01 03:52 UTC: no
         address edited since 11-06.
-- [ ] **18.** Day 15 (2026-11-23) or later, with no objection left unanswered: upload the
-      pilot tile from `skfd imports` (`run.py --prod`). Stop. Look at it in iD
-      and JOSM, and read the changeset. Before the upload: click through run
-      123's decisions and approve its 10 spot checks. That covers steps 5–6.
-      Then post [`drafts/forum-pilot-reply.md`](drafts/forum-pilot-reply.md)
-      with the changeset id filled in.
+- [x] **18.** Pilot uploaded 2026-12-01 05:20 UTC from `skfd imports`:
+      [changeset 192690374](https://www.openstreetmap.org/changeset/192690374),
+      494 nodes created (run 123: 494 uploaded, 660 Balmoral rejected). The
+      534 McKellar river-outline vertex was stripped from `skfd` first. The
+      first attempt failed on Thunder Bay's `syn:` ids before sending
+      anything (engine `e5459425` fixed it) and the retry reused the same
+      changeset.
+      - Forum reply posted 2026-12-01:
+        [post 7](https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917/7).
+      - Wiki proposal republished as In progress, with the changeset.
+      - Import/Catalogue entry: In progress, start 2026-12-01; its source tag
+        corrected to `source:addr` and its FWFN note to "not imported".
+      - **One-week hold ends 2026-12-08.**
 - [ ] **19.** One-week hold. Then ward by ward, one tile per changeset, at most
       one a minute. `run_for_all` is safe for FWFN since 2026-11-30:
       `[municipality] exclude = ["FWFN"]` in `config.toml` (engine `25ff0812`)
