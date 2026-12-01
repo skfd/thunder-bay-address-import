@@ -159,7 +159,9 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       the engine has no single-run delete, and its only helper,
       `delete_all_runs`, wipes every run not yet uploaded, the pilot included.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
-      and after each ward.
+      and after each ward. After the pilot: done 2026-12-01,
+      [`tool-db-20261201`](https://github.com/skfd/thunder-bay-address-import/releases/tag/tool-db-20261201)
+      (9 MB, kv empty, no secret from `.env.prod` or `osm_auth.json` in it).
 - [ ] **21.** Watch the forum thread and the account history; answer within a
       day.
 
