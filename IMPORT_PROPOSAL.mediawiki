@@ -1,13 +1,13 @@
 {{Map of imports| name = Thunder Bay Address Points
 | description = Human-reviewed import of missing civic address points from the City of Thunder Bay open data. Fort William First Nation's addresses are not imported.
 | user = [https://www.openstreetmap.org/user/skfd%20imports skfd imports]
-| status = Proposed
+| status = In progress
 }}
 
 == Status ==
 
-* '''Stage:''' Proposed. Community review open from 2026-11-08 to 2026-11-22; nothing has been uploaded.
-* '''Last revised:''' 2026-11-09
+* '''Stage:''' In progress. Community review ran from 2026-11-08 to 2026-11-22 with no objection left open. The Phase 1 pilot was uploaded on 2026-12-01 ([https://www.openstreetmap.org/changeset/192690374 changeset 192690374], 494 addresses), and a one-week hold follows before Phase 2.
+* '''Last revised:''' 2026-12-01
 * '''Contact:''' toronto@comentality.com
 * '''OSM import account:''' [[osm:user/skfd imports|skfd imports]], dedicated to imports; the maintainer's personal account ([[User:skfd|skfd]]) uploads nothing from this tooling.
 * '''Discussion:''' [https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917 forum thread] on the OSM Community Forum, tagged <code>import</code>.
@@ -71,7 +71,7 @@ Baseline conflation (2026-11-08) against the 2026-11-06 Geofabrik extract: 322 a
 Each phase can ship on its own and be reverted on its own.
 
 * '''Phase 0 — community review.''' This page, a forum post tagged <code>import</code>, and a 14-day feedback window.
-* '''Phase 1 — pilot, one tile.''' <code>mckellar-sw-sw-ne</code> in downtown Fort William: 495 candidates, 493 of them missing, fully reviewed by hand. One-week hold before Phase 2.
+* '''Phase 1 — pilot, one tile.''' <code>mckellar-sw-sw-ne</code> in downtown Fort William: 495 candidates, 493 of them missing, fully reviewed by hand. One-week hold before Phase 2. '''Done 2026-12-01:''' 494 addresses in [https://www.openstreetmap.org/changeset/192690374 changeset 192690374].
 * '''Phase 2 — the City, ward by ward.''' One tile per changeset, 250–750 source addresses each, at most one changeset a minute by manual cadence.
 * '''Phase 3 — Fort William First Nation.''' Dropped on 2026-11-30; see [[#Fort William First Nation|§ Fort William First Nation]].
 * '''Phase 4 — closeout and upkeep.''' A closing report here and on the forum thread. After that the City's new addresses are added monthly under the same rules, as for [[Toronto/Import/AddressPoints#Continuous maintenance|Toronto]].
