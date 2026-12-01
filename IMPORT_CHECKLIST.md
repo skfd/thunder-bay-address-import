@@ -148,8 +148,9 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       keeps every FWFN row out of ingest. It still creates the 9
       `fort-william-first-nation-*` runs, but they are empty. A throwaway run
       of one of them ingested 0 candidates and audited
-      `municipality_excluded: 61`, and was deleted. Delete those empty runs
-      if they clutter the run list.
+      `municipality_excluded: 61`, and was deleted. Leave the empty runs be:
+      the engine has no single-run delete, and its only helper,
+      `delete_all_runs`, wipes every run not yet uploaded, the pilot included.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward.
 - [ ] **21.** Watch the forum thread and the account history; answer within a
