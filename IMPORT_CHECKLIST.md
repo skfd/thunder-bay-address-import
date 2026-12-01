@@ -12,7 +12,7 @@ Where things are:
 ## Phase 0 — Data and baseline (Claude)
 
 - [x] **1.** Decide on Fort William First Nation: included, as its own gated
-      phase (README).
+      phase (README). **Superseded 2026-11-30: not imported.**
 - [x] **2.** Name the FWFN tiles: `[city] orphan_name`, engine `ac0834ce`.
 - [x] **3.** Refresh the OSM extract and build the tiles (2026-11-08). The
       extract is the 2026-11-06 Geofabrik PBF. 122 tiles. All 378 FWFN rows
@@ -50,8 +50,8 @@ Found on the way, and now in the drafts:
 
 ## Phase 2 — Decisions only you can make
 
-- [x] **8.** FWFN wait: 30 days; no reply means Phase 3 is skipped
-      (2026-11-08).
+- [x] **8.** ~~FWFN wait: 30 days; no reply means Phase 3 is skipped
+      (2026-11-08).~~ Moot: FWFN is not imported (2026-11-30).
 - [x] **9.** `270-1` numbers: split into `addr:housenumber` + `addr:unit`
       (2026-11-08). Engine `32528ac8`, `[source_fields] unit =
       "number-after-hyphen"`, `[units] policy = "per-door-or-collapse"`. The
@@ -83,8 +83,8 @@ Found on the way, and now in the drafts:
 - [x] **12.** The 9 `fort-william-first-nation-*` runs from the baseline were
       deleted the same night (2026-11-08), so the review UI holds no FWFN
       candidate one click from upload. Their numbers are kept in step 4 (361
-      missing, 8 skipped). Before Phase 6, re-run those tiles with fresh data
-      and the Nation's answers.
+      missing, 8 skipped). Never re-run those tiles: FWFN is not imported
+      (2026-11-30).
 
 ## Phase 4 — Outreach (you)
 
@@ -100,8 +100,8 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
       status Proposed. `IMPORT_PROPOSAL.mediawiki` matches what was saved.
 - [x] **13a.** Listed on [Import/Catalogue](https://wiki.openstreetmap.org/wiki/Import/Catalogue)
       under Ongoing Imports, Semi-Automated, status Proposed (2026-11-08).
-- [x] **14.** FWFN letter sent 2026-11-08 from toronto@comentality.com. No
-      reply by **2026-12-08** means Phase 6 is skipped.
+- [x] **14.** FWFN letter sent 2026-11-08 from the maintainer address. The
+      import no longer waits on it (2026-11-30).
 - [x] **15.** Notes to Matthew Darwin and eireidium sent from `skfd`
       2026-11-08 (04:35 UTC).
 - [x] **16.** Forum announcement posted 2026-11-08:
@@ -121,16 +121,11 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
 - [ ] **21.** Watch the forum thread and the account history; answer within a
       day.
 
-## Phase 6 — Fort William First Nation
+## Phase 6 — Fort William First Nation: dropped
 
-- [ ] **22.** Upload only when step 8's condition is met. Apply anything the
-      Nation asked for: names, spellings, a subset. If they said no, write that
-      on the wiki and drop the phase.
-- [ ] **23.** Separate changesets, the FWFN tiles only. The comment template
-      (`[upload] changeset_comment_template`) stamps them "Thunder Bay Open
-      Data address import". The data is the City's, so that's accurate, but
-      you may want a comment that also names Fort William First Nation for
-      this phase.
+Decided 2026-11-30: Fort William First Nation's 378 addresses are not
+imported. It is our decision, not the Nation's (README, Decisions). Never run
+the 9 `fort-william-first-nation-*` tiles.
 
 ## Phase 7 — Close and maintain
 

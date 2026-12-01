@@ -6,7 +6,8 @@ scaffolded 2026-08-16 by the breadth-first onboarding loop (engine
 2026-11-07** — the next city after Toronto and Guelph. **Announced
 2026-11-08**: [wiki proposal](https://wiki.openstreetmap.org/wiki/Thunder_Bay/Address_Import),
 [forum thread](https://community.openstreetmap.org/t/thunder-bay-address-import-proposal-for-review/149917), letter to Fort William First Nation. The review window
-closes 2026-11-22; no uploads made. What to do next, in order:
+closed 2026-11-23 with no objection open; the pilot is being prepared
+(2026-11-30), no uploads made yet. What to do next, in order:
 [`IMPORT_CHECKLIST.md`](IMPORT_CHECKLIST.md). The texts as sent are in
 [`drafts/`](drafts/).
 
@@ -15,23 +16,21 @@ closes 2026-11-22; no uploads made. What to do next, in order:
 
 ## Decisions (2026-11-07)
 
-- **Fort William First Nation's addresses are included, as their own phase.**
-  The City's layer carries 378 FWFN rows (`CITY = 'FWFN'`; 370 with a civic
-  number, 8 without). They are a separate jurisdiction, so they upload only
-  after FWFN has been written to and given time to answer, and never in the
-  same changeset as a City tile. They already sit apart: outside every ward
-  polygon, so `[city] orphan_name` puts them in their own tiles, named
-  "Fort William First Nation". If FWFN says no, the phase is dropped and the
-  wiki says so. Letter: [`drafts/fwfn-letter.md`](drafts/fwfn-letter.md).
-- **One wiki proposal, not two projects.** Same source, licence, tooling and
-  account; the FWFN phase has its own section, gate and changesets. There is
-  no Canadian OSM precedent for importing on reserve land either way
-  (research 2026-11-07, sources in the letter draft), so the page says what
-  we did and why.
-- **"Squaw Bay Rd" is not uploaded under that name.** 84 FWFN addresses are
-  on it in the City's data. The word is a slur and much of Canada has been
-  renaming it; the letter asks FWFN what the road is called. Until they
-  answer, those 84 stay in the FWFN phase's review queue.
+- **Fort William First Nation's addresses are not imported** (decided
+  2026-11-30, replacing the 2026-11-07 decision to include them as their own
+  gated phase). The City's layer carries 378 FWFN rows (`CITY = 'FWFN'`). It
+  is our decision and does not speak for the Nation; the letter of
+  2026-11-08 ([`drafts/fwfn-letter.md`](drafts/fwfn-letter.md)) went out
+  before it, and the decision does not wait on its answer. The rows already
+  sit apart: outside every ward polygon, so `[city] orphan_name` puts them in
+  their own 9 tiles, named "Fort William First Nation". Never run those tiles.
+- **One wiki proposal.** Its Fort William First Nation section says the
+  phase was dropped and why. There is no Canadian OSM precedent for importing
+  on reserve land either way (research 2026-11-07, sources in the letter
+  draft).
+- **"Squaw Bay Rd" is not uploaded.** 84 FWFN addresses are on it in the
+  City's data. The word is a slur and much of Canada has been renaming it.
+  The road is on FWFN land, so dropping the FWFN phase settles it.
 - **The tiles are frozen for the whole import** (decided 2026-11-08). Tile
   ids don't survive a rebuild, so `[tiles] frozen` in `config.toml` stops
   `tiles_build`. The 122 tiles of 2026-11-08 are committed in
@@ -72,7 +71,7 @@ Its integer number column drops house qualifiers ("963" vs "963 1/2") — the
 (2026-08-16). No unit field exists (confirmed). **The FWFN question**: the
 city layer publishes 378 Fort William First Nation addresses — a separate
 jurisdiction; they surface as the exact orphan set of the 7-ward tile
-fabric (99.16% coverage otherwise) and must be resolved before any upload.
+fabric (99.16% coverage otherwise). Resolved 2026-11-30: not imported.
 Thunder Bay amalgamated Port Arthur and Fort William in 1970.
 
 Entry state probed 2026-08-16 (`onboarding/entry-state-2026-08-16.json`):

@@ -1,5 +1,5 @@
 {{Map of imports| name = Thunder Bay Address Points
-| description = Human-reviewed import of missing civic address points from the City of Thunder Bay open data, with Fort William First Nation's addresses as a separate phase gated on contacting the Nation.
+| description = Human-reviewed import of missing civic address points from the City of Thunder Bay open data. Fort William First Nation's addresses are not imported.
 | user = [https://www.openstreetmap.org/user/skfd%20imports skfd imports]
 | status = Proposed
 }}
@@ -21,7 +21,7 @@ Thunder Bay is on the traditional lands of the Anishinaabe peoples, including Fo
 
 <small>The first sentence adapts the City of Thunder Bay's [https://www.thunderbay.ca/city-hall/indigenous-relations/deepening-understanding/ Deepening Understanding] page.</small>
 
-The 378 addresses on Fort William First Nation reserve land wait until the Nation has answered our letter, and are left out if it has not answered within 30 days; see [[#Fort William First Nation|§ Fort William First Nation]].
+The 378 addresses on Fort William First Nation reserve land are not imported; see [[#Fort William First Nation|§ Fort William First Nation]].
 
 == Summary ==
 
@@ -29,7 +29,7 @@ Human-reviewed import of '''missing civic address points''' from the City of Thu
 
 Thunder Bay's addresses in OSM today are almost entirely '''CanVec 6.0 interpolation''': 6,604 <code>addr:interpolation</code> ways (odd/even block ranges), whose endpoints are 12,763 of the 12,950 address nodes in the city (2026-11-06 Geofabrik extract). Apart from those there are about 190 standalone address nodes and 390 address-bearing ways. There are no import tags, no import page and little recent address activity; the last broad change was a 2018 retag.
 
-'''Geographic scope:''' the City of Thunder Bay, Ontario, plus Fort William First Nation land in a separate phase. The City's 7 wards (Westfort, McIntyre, Neebing, Red River, Northwood, McKellar, Current River) split the work into review tiles.
+'''Geographic scope:''' the City of Thunder Bay, Ontario. Fort William First Nation land is left out. The City's 7 wards (Westfort, McIntyre, Neebing, Red River, Northwood, McKellar, Current River) split the work into review tiles.
 
 Scope numbers (source snapshot #18, 2026-11-07):
 
@@ -38,14 +38,14 @@ Scope numbers (source snapshot #18, 2026-11-07):
 |-
 | City of Thunder Bay (<code>CITY = THUNDER BAY</code>) || 44,722 || Candidates, phases 1–2.
 |-
-| Fort William First Nation (<code>CITY = FWFN</code>) || 378 || Phase 3, gated. 8 have no civic number and are dropped.
+| Fort William First Nation (<code>CITY = FWFN</code>) || 378 || Not imported (decided 2026-11-30).
 |-
 | No <code>CITY</code> value || 2 || Reviewed by hand.
 |-
 ! Total !! 45,102 !! Before conflation.
 |}
 
-Baseline conflation (2026-11-08) against the 2026-11-06 Geofabrik extract: 322 already in OSM, 27 near-matches for review, '''44,740 missing''' (44,379 in the City, 361 on Fort William First Nation land); 9 rows with no civic number are skipped. Only the missing ones are candidates for upload. The near-total gap is what the CanVec situation below predicts.
+Baseline conflation (2026-11-08) against the 2026-11-06 Geofabrik extract: 322 already in OSM, 27 near-matches for review, '''44,740 missing''' (44,379 in the City, 361 on Fort William First Nation land, which are not imported); 9 rows with no civic number are skipped. Only the missing ones are candidates for upload. The near-total gap is what the CanVec situation below predicts.
 
 == Goals and non-goals ==
 
@@ -73,17 +73,14 @@ Each phase can ship on its own and be reverted on its own.
 * '''Phase 0 — community review.''' This page, a forum post tagged <code>import</code>, and a 14-day feedback window.
 * '''Phase 1 — pilot, one tile.''' <code>mckellar-sw-sw-ne</code> in downtown Fort William: 495 candidates, 493 of them missing, fully reviewed by hand. One-week hold before Phase 2.
 * '''Phase 2 — the City, ward by ward.''' One tile per changeset, 250–750 source addresses each, at most one changeset a minute by manual cadence.
-* '''Phase 3 — Fort William First Nation.''' Only after the Nation has answered, or after the wait in [[#Fort William First Nation|§ Fort William First Nation]]. Its own tiles and changesets, never mixed with City tiles.
+* '''Phase 3 — Fort William First Nation.''' Dropped on 2026-11-30; see [[#Fort William First Nation|§ Fort William First Nation]].
 * '''Phase 4 — closeout and upkeep.''' A closing report here and on the forum thread. After that the City's new addresses are added monthly under the same rules, as for [[Toronto/Import/AddressPoints#Continuous maintenance|Toronto]].
 
 == Fort William First Nation ==
 
-The City's address layer includes 378 points on Fort William First Nation land, a separate jurisdiction from the City. They have no City parcel number. The City publishes them under the same open licence, so the licence permits importing them. But we must ask the Nation, since it is a separate jurisdiction. There is no Canadian OSM import precedent we could find either way.
+The City's address layer includes 378 points on Fort William First Nation land, a separate jurisdiction from the City. They have no City parcel number. The City publishes them under the same open licence, so the licence permits importing them. There is no Canadian OSM import precedent we could find either way.
 
-* A letter went to FWFN Lands & Governance on 2026-11-08 asking: whether the Nation is comfortable with the addresses being in OSM; who assigns them; and whether there is a process to follow.
-* '''If the Nation says no''', Phase 3 does not happen, and this page says so.
-* '''If the Nation asks for changes''' (names, spellings, a subset), we make them.
-* '''If there is no reply''' after 30 days, we skip Phase 3.
+'''We decided on 2026-11-30 not to import them.''' This is our decision. It does not speak for the Nation. A letter went to FWFN Lands & Governance on 2026-11-08; this change does not depend on its answer. No FWFN address is in any changeset of this import. They are kept out by the source's own municipality field (<code>CITY = FWFN</code>), and they sit in their own review tiles outside every ward.
 
 == CanVec interpolation ==
 
@@ -126,7 +123,7 @@ All uploads are '''nodes'''.
 | <code>addr:postcode</code> || OSM || Only copied from a same-address POI already in OSM. The City publishes no postcodes, and none are invented.
 |}
 
-'''Not written:''' <code>addr:city</code> (redundant inside the city; for FWFN, ask the Nation first), <code>addr:province</code>, <code>addr:country</code>, <code>addr:unit</code> except the 14 Caribou Crescent doors, ward, parcel id, property type.
+'''Not written:''' <code>addr:city</code> (redundant inside the city), <code>addr:province</code>, <code>addr:country</code>, <code>addr:unit</code> except the 14 Caribou Crescent doors, ward, parcel id, property type.
 
 === Changeset tags ===
 
@@ -169,9 +166,9 @@ The same pipeline, checks, review queue, audit log and upload manifest as [[Toro
 |-
 | A standalone address already in OSM in another spelling || <code>nearby_street_mismatch</code> surfaces spelling variants; the pilot is reviewed by hand.
 |-
-| Adding addresses a First Nation did not want added || Phase 3 is gated on the letter and wait above; no FWFN address is ever in a City changeset.
+| Adding addresses a First Nation did not want added || No FWFN address is imported; see [[#Fort William First Nation|§ Fort William First Nation]].
 |-
-| An offensive street name copied from the source || Street names are reviewed per tile; "Squaw Bay Road" is held for the Nation's answer.
+| An offensive street name copied from the source || Street names are reviewed per tile; "Squaw Bay Road" is on Fort William First Nation land, so it is not imported.
 |-
 | Community unaware || This page, the forum thread, local mappers contacted directly, and a run name in every changeset comment.
 |}
