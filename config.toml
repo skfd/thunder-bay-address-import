@@ -61,6 +61,27 @@ unit = "number-after-hyphen"
 # property-ownership class, NOT Toronto's address_class semantics (no Land
 # Entrance analogue) — undeclared for-cause.
 
+[streets.overrides]
+# OSM's road name wins (decided 2026-12-17). Found by
+# onboarding/street_name_check.py on the McKellar runs: no OSM road carries the
+# City's spelling, and the road it means is 15-40 m away. The City's spelling
+# of the numbered avenues goes onto those roads as alt_name, by hand, before
+# their tiles are uploaded (docs/alt-name-step.md).
+"FIRST AVE" = "1st Avenue"
+"SECOND AVE" = "2nd Avenue"
+"THIRD AVE" = "3rd Avenue"
+"FOURTH AVE" = "4th Avenue"
+"FIFTH AVE" = "5th Avenue"
+"SIXTH AVE" = "6th Avenue"
+"SEVENTH AVE" = "7th Avenue"
+# The City tells its two Lincoln Streets apart by former town (Fort William,
+# Port Arthur). That is a disambiguator, not part of the name, so it gets no
+# alt_name.
+"LINCOLN (F.W.) ST" = "Lincoln Street"
+"LINCOLN (P.A.) ST" = "Lincoln Street"
+# Case only: title-casing can't produce the capital D.
+"MACDONELL ST" = "MacDonell Street"
+
 [units]
 # Only the 14 Caribou Cres rows carry a unit. Sequential 1..5 at door spacing,
 # so t2/units.py keeps them as one node per door with addr:unit.

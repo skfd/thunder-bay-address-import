@@ -181,7 +181,13 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         - Same name, written differently (132): First, Second, Third, Fourth,
           Fifth, Sixth and Seventh Avenue (OSM `1st Avenue` ...),
           `Lincoln (f.w.)` and `Lincoln (p.a.) Street`, `Macdonell Street`
-          (OSM `MacDonell Street`).
+          (OSM `MacDonell Street`). **Done 2026-12-17**: OSM's spelling, as
+          10 `[streets.overrides]` in `config.toml`, applied to the 133 rows
+          in runs 125–143 (verdicts unchanged; backup in
+          `data/thunder-bay/pre-overrides-2026-12-17/`). The City's spelling of
+          the numbered avenues goes onto the roads as `alt_name`, by hand,
+          before run 136 is uploaded: [docs/alt-name-step.md](docs/alt-name-step.md).
+          - [ ] alt_name changeset: ___
         - City and OSM disagree (67): Pacific Avenue (45; OSM splits it into
           East and West, so one override can't fix it), Mooney Avenue (13; OSM
           `Mooney Street`), Waverly Street (9; OSM `Waverley Street`).
