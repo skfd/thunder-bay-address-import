@@ -166,6 +166,37 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         off it), and no `THUNDER BAY` row anywhere is. Only FWFN rows are,
         and ingest drops those. No fix needed; recheck only if a later feed
         puts a City address on reserve land.
+      - **McKellar runs made 2026-12-17: runs 125–143**, every McKellar tile
+        but the pilot's. OSM extract of 2026-12-16 (all 494 pilot nodes are in
+        it, unchanged), source snapshot 71. 7,758 candidates: 46 MATCH, 4
+        MATCH_FAR, 7,708 MISSING; 129 open for review (123 of them spot
+        checks). No address is in two of these runs or in the pilot. Same
+        result as 11-08 plus one new address, 125 North St. Runs 80–99 are
+        superseded: **don't review or upload them** (83 is the pilot's tile).
+        `tool.db` backed up to `data/thunder-bay/pre-mckellar-2026-12-17/`.
+      - **Street names to settle before uploading** (2026-12-17). 233 McKellar
+        addresses, 230 of them auto-approved, are on 20 streets with no OSM
+        road of that name. `onboarding/street_name_check.py` lists them; run
+        it for every ward.
+        - Same name, written differently (132): First, Second, Third, Fourth,
+          Fifth, Sixth and Seventh Avenue (OSM `1st Avenue` ...),
+          `Lincoln (f.w.)` and `Lincoln (p.a.) Street`, `Macdonell Street`
+          (OSM `MacDonell Street`).
+        - City and OSM disagree (67): Pacific Avenue (45; OSM splits it into
+          East and West, so one override can't fix it), Mooney Avenue (13; OSM
+          `Mooney Street`), Waverly Street (9; OSM `Waverley Street`).
+        - No such road in OSM (34): Oasis Lane 20, Kam Street 6, Vista Lane 4,
+          and one each on Moss Street, Langworthy Avenue, 9th and 15th Avenue.
+        - 71 more are over 150 m from the OSM road of their own name. Most
+          notable: 209 McVicar St, 6.7 km from McVicar Street and next to 210
+          Ross St, so probably a City error; and Balmoral St, which OSM splits
+          into plain, North and South. **Five uploaded pilot addresses are on
+          it** (400, 430, 470, 600, 640 Balmoral Street); beside 430 and 640
+          the OSM road is `Balmoral Street South`.
+        - Runs 125, 128, 137, 138, 139 and 142 have neither problem.
+        - Outside McKellar the 11-08 runs show about 105 more such names,
+          e.g. `St. Paul Street` (OSM `St Paul Street`) and `15th Side Road`
+          (OSM `15th Sideroad`).
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward. After the pilot: done 2026-12-01,
       [`tool-db-20261201`](https://github.com/skfd/thunder-bay-address-import/releases/tag/tool-db-20261201)
