@@ -194,6 +194,14 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         - City and OSM disagree (67): Pacific Avenue (45; OSM splits it into
           East and West, so one override can't fix it), Mooney Avenue (13; OSM
           `Mooney Street`), Waverly Street (9; OSM `Waverley Street`).
+          **Decided 2026-12-18**: the street signs say Waverley Street and
+          Mooney Street, so both are overrides, applied to the 22 rows in runs
+          133, 141 and 143 (verdicts unchanged; backup in
+          `data/thunder-bay/pre-overrides-2026-12-18/`). Pacific Avenue and
+          Balmoral Street keep the City's plain name, even beside OSM's
+          East/West and North/South sections.
+        - Roads missing from OSM: to be mapped from imagery before their
+          addresses go up.
         - No such road in OSM (34): Oasis Lane 20, Kam Street 6, Vista Lane 4,
           and one each on Moss Street, Langworthy Avenue, 9th and 15th Avenue.
         - 71 more are over 150 m from the OSM road of their own name. Most

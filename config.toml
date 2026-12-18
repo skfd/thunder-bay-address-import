@@ -81,6 +81,10 @@ unit = "number-after-hyphen"
 "LINCOLN (P.A.) ST" = "Lincoln Street"
 # Case only: title-casing can't produce the capital D.
 "MACDONELL ST" = "MacDonell Street"
+# The street signs agree with OSM, not the City (checked by the mapper,
+# decided 2026-12-18). No alt_name: the City's form is an error, not a name.
+"WAVERLY ST" = "Waverley Street"
+"MOONEY AVE" = "Mooney Street"
 
 [units]
 # Only the 14 Caribou Cres rows carry a unit. Sequential 1..5 at door spacing,
