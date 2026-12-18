@@ -17,9 +17,12 @@ them are approved without review, so review alone won't catch them.
 - **NAME_UNNAMED_WAY**: OSM has the road, unnamed. Add the name (like Vista Lane).
 - **PARTLY_MAPPED / DRAW_ROAD**: the road is partly or entirely missing (like Moss
   Street).
-- **NOT_IN_CITY_NET**: the City's own street network has no such street. These are
-  unopened road allowances, new streets, or City errors (`Meadpw Place` is a typo
-  for Meadow Place, new in the feed).
+- **NOT_IN_CITY_NET**: the City's own street network has no street of that name
+  near its addresses. The cause is not known yet, so don't reject them on
+  this alone. For example, the 107th-115th Street cluster (run 161, 80
+  addresses) lies along the City's 108th Avenue. One is a plain typo:
+  `Meadpw Place` (8, new in the feed) is Meadow Place, and OSM has no road
+  there yet either.
 
 The percentages are the share of the City's line within 12 m of each OSM way.
 
@@ -140,7 +143,15 @@ The percentages are the share of the City's line within 12 m of each OSM way.
 ## Per run
 
 Problem names are the ones above. Far is the number of addresses over 150 m
-from the OSM road with their name: a review aid, mostly long rural lots.
+from the OSM road with their name (925 in all). The biggest groups are road
+sections OSM doesn't have yet: Willard, Chilton and Sifton Avenue in the 4000s
+are 1-1.8 km past where OSM's road ends. Next come names split by a direction:
+the City's `Ford Street South` sits beside OSM's plain `Ford Street`. Rural
+lots set back from the road are the smallest group.
+
+**Hold** any run carrying `John St. Road`, a `St.` name, `Greengate Circ` or
+`Meadpw Place`. Their addresses are approved, and would upload a spelling no
+OSM road has.
 
 | Run | Tile | Addresses | Review | Far | Street names with no OSM road |
 |---|---|---|---|---|---|

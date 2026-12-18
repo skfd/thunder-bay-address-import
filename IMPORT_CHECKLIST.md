@@ -234,8 +234,10 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         of 2026-12-16. 36,529 candidates: the 11-08 runs plus the City's
         changes up to 11-30 (71 new addresses, 10 gone; Erindale Crescent
         became Erindale Street), with verdicts otherwise identical. **Runs 1–114
-        are superseded: don't review or upload them.** The map, the tile page
-        and the next/previous tile buttons all pick a tile's newest run. Backup
+        are superseded: don't review or upload them.** The next/previous tile
+        buttons pick a tile's newest run, and the tile page and the dashboard
+        list newest first, but the old runs are still there and still
+        uploadable: open only 125–143 and 144–236. Backup
         in `data/thunder-bay/pre-citywide-2026-12-18/`.
         - Before building, 8 more spelling overrides (the four `Side Road`s,
           `Cadillac Circ`, `R.S. Piper`, `Lar-Den`, `Macdougall`), so they are
@@ -248,7 +250,13 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           [docs/street-check-citywide.md](docs/street-check-citywide.md).
           1,681 addresses on 100 names have no OSM road of that name (1,643
           auto-approved). 34 runs have none, and 24 of those have nothing over
-          150 m from its road either.
+          150 m from its road either. `Greengate Circ` (33) and `Meadpw Place`
+          (8, a City typo, no OSM road yet) would also upload wrong: hold
+          their runs with the `St.` ones.
+        - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
+          changesets, no address edited in Thunder Bay. Only `skfd`'s four
+          street edits, and three `#mapyourgrid` changesets whose address
+          edits are in Burnaby, Ottawa and Sudbury.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward. After the pilot: done 2026-12-01,
       [`tool-db-20261201`](https://github.com/skfd/thunder-bay-address-import/releases/tag/tool-db-20261201)
