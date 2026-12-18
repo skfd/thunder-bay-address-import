@@ -95,10 +95,16 @@ unit = "number-after-hyphen"
 "CADILLAC CIRC" = "Cadillac Circle"
 "R.S. PIPER AVE" = "R S Piper Avenue"
 "LAR-DEN CT" = "Lar Den Court"
-# Not yet: "JOHN ST. RD" = "John Street Road" and "ST. PAUL ST" = "St Paul
-# Street" (and St Clair, St George, St James, St Joseph, St Vincent). The
-# engine refuses them because they normalize the same, yet the upload would
-# still write "St. Paul Street" beside OSM's "St Paul Street".
+# Periods only: these normalize the same, so matching never moved, but without
+# them the upload writes "St. Paul Street" beside OSM's "St Paul Street"
+# (accepted by the engine since e86ed1d7).
+"JOHN ST. RD" = "John Street Road"
+"ST. CLAIR AVE" = "St Clair Avenue"
+"ST. GEORGE AVE" = "St George Avenue"
+"ST. JAMES ST" = "St James Street"
+"ST. JOSEPH ST" = "St Joseph Street"
+"ST. PAUL ST" = "St Paul Street"
+"ST. VINCENT AVE" = "St Vincent Avenue"
 # Case only, like MacDonell.
 "MACDOUGALL ST" = "MacDougall Street"
 
