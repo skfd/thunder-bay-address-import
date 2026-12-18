@@ -208,8 +208,14 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           those 9 addresses are probably City errors, to reject at review.
           Oasis Lane and most of Vista Lane: mapped from imagery 2026-12-18 in
           [changeset 193448247](https://www.openstreetmap.org/changeset/193448247).
-          Still to upload: `name=Vista Lane` on the Beverly Street stretch
-          (way 1595454069), and Moss Street (new, from Park Avenue).
+          `name=Vista Lane` on the Beverly Street stretch (way 1595454069):
+          [changeset 193448479](https://www.openstreetmap.org/changeset/193448479).
+          Moss Street, new from Park Avenue on the City's line:
+          [changeset 193448459](https://www.openstreetmap.org/changeset/193448459).
+          Both checked 2026-12-18: exactly the prepared edits. The 25
+          addresses on these three roads now have their road; the 9 others
+          (Kam Street 6, Langworthy Avenue, 9th and 15th Avenue) are approved
+          automatically and must be rejected at review.
         - No such road in OSM (34): Oasis Lane 20, Kam Street 6, Vista Lane 4,
           and one each on Moss Street, Langworthy Avenue, 9th and 15th Avenue.
         - 71 more are over 150 m from the OSM road of their own name. Most
