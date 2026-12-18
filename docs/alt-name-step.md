@@ -46,6 +46,9 @@ In iD it works the same way: shift-click the ways of one avenue, then add the
 tag in the multi-selection editor. The JOSM search makes it harder to miss a
 way.
 
+**Done 2026-12-18**: [changeset 193442435](https://www.openstreetmap.org/changeset/193442435)
+from `skfd`, 13 ways.
+
 ## What waits for it
 
 Only **run 136** (`mckellar-nw-se`). It holds 109 of the 112 numbered-avenue

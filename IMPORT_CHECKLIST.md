@@ -187,7 +187,10 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           `data/thunder-bay/pre-overrides-2026-12-17/`). The City's spelling of
           the numbered avenues goes onto the roads as `alt_name`, by hand,
           before run 136 is uploaded: [docs/alt-name-step.md](docs/alt-name-step.md).
-          - [ ] alt_name changeset: ___
+          - [x] alt_name changeset uploaded 2026-12-18 00:03 UTC from `skfd`:
+            [changeset 193442435](https://www.openstreetmap.org/changeset/193442435),
+            13 ways, `alt_name` added and nothing else changed (checked
+            against each way's previous version). Run 136 can go up.
         - City and OSM disagree (67): Pacific Avenue (45; OSM splits it into
           East and West, so one override can't fix it), Mooney Avenue (13; OSM
           `Mooney Street`), Waverly Street (9; OSM `Waverley Street`).
