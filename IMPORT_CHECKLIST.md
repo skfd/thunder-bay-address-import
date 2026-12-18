@@ -252,7 +252,25 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           auto-approved). 34 runs have none, and 24 of those have nothing over
           150 m from its road either. `Greengate Circ` (33) and `Meadpw Place`
           (8, a City typo, no OSM road yet) would also upload wrong: hold
-          their runs with the `St.` ones.
+          runs 184–187.
+        - `St.` and `John St. Road`: **done 2026-12-18**. Engine `e86ed1d7`
+          accepts an override that changes only punctuation; the 7 overrides
+          were applied to the 309 addresses in runs 165, 167–169, 171, 205,
+          223, 224, 228 and 230 by rewriting `street_raw` alone (same
+          `street_norm`, so verdicts and reviews are untouched; backup in
+          `data/thunder-bay/pre-st-spelling-2026-12-18/`). Those runs are no
+          longer held for this.
+        - OSM typos, the City is right: `Riverveiw Drive West` (90 addresses),
+          `Longbow Cresent` (31), `Foothil Drive` (26). Rename prepared
+          2026-12-18 as `data/thunder-bay/josm/street-typos-2026-12-18.osm`
+          (6 roads, plus `addr:street` on the 14 CanVec endpoints and 1
+          building that carry the Riverveiw typo), to open in JOSM and upload
+          from `skfd`. JOSM's remote control was down, so it isn't loaded yet.
+        - Directions the City has and OSM's roads don't (Empire Avenue East
+          170, Redwood Avenue West 182, Parkway Drive West 65, Tarbutt Street
+          South 46): the CanVec range endpoints follow OSM's roads (Empire
+          Avenue 58, Redwood Avenue 48 and 4 `West`, Parkway Drive 13, Tarbutt
+          Street 26). Not decided.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address
