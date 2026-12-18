@@ -85,6 +85,22 @@ unit = "number-after-hyphen"
 # decided 2026-12-18). No alt_name: the City's form is an error, not a name.
 "WAVERLY ST" = "Waverley Street"
 "MOONEY AVE" = "Mooney Street"
+# Citywide check of 2026-12-18 (onboarding/street_name_check.py over the 11-08
+# runs): the same name written differently, OSM's road 13-31 m away. OSM's
+# spelling wins, as on 2026-12-17. No alt_name: punctuation and spacing only.
+"15TH SIDE RD" = "15th Sideroad"
+"20TH SIDE RD" = "20th Sideroad"
+"22ND SIDE RD" = "22nd Sideroad"
+"25TH SIDE RD" = "25th Sideroad"
+"CADILLAC CIRC" = "Cadillac Circle"
+"R.S. PIPER AVE" = "R S Piper Avenue"
+"LAR-DEN CT" = "Lar Den Court"
+# Not yet: "JOHN ST. RD" = "John Street Road" and "ST. PAUL ST" = "St Paul
+# Street" (and St Clair, St George, St James, St Joseph, St Vincent). The
+# engine refuses them because they normalize the same, yet the upload would
+# still write "St. Paul Street" beside OSM's "St Paul Street".
+# Case only, like MacDonell.
+"MACDOUGALL ST" = "MacDougall Street"
 
 [units]
 # Only the 14 Caribou Cres rows carry a unit. Sequential 1..5 at door spacing,

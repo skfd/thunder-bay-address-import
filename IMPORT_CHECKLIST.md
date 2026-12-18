@@ -228,6 +228,27 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
         - Outside McKellar the 11-08 runs show about 105 more such names,
           e.g. `St. Paul Street` (OSM `St Paul Street`) and `15th Side Road`
           (OSM `15th Sideroad`).
+      - **Any tile, in any order (decided 2026-12-18)**, as in Toronto, not ward
+        by ward. Every other tile got a new run on 2026-12-18: **runs
+        144–236**, the 93 non-McKellar tiles, source snapshot 71, OSM extract
+        of 2026-12-16. 36,529 candidates: the 11-08 runs plus the City's
+        changes up to 11-30 (71 new addresses, 10 gone; Erindale Crescent
+        became Erindale Street), with verdicts otherwise identical. **Runs 1–114
+        are superseded: don't review or upload them.** The map, the tile page
+        and the next/previous tile buttons all pick a tile's newest run. Backup
+        in `data/thunder-bay/pre-citywide-2026-12-18/`.
+        - Before building, 8 more spelling overrides (the four `Side Road`s,
+          `Cadillac Circ`, `R.S. Piper`, `Lar-Den`, `Macdougall`), so they are
+          in runs 144–236 from the start.
+        - `John St. Road` (227) and the six `St.` names (`St. Paul Street`
+          and others, 82) can't be overrides: the engine refuses an entry that
+          normalizes the same, yet the upload would write `St. Paul Street`
+          beside OSM's `St Paul Street`. Needs an engine change.
+        - Street check over runs 144–236:
+          [docs/street-check-citywide.md](docs/street-check-citywide.md).
+          1,681 addresses on 100 names have no OSM road of that name (1,643
+          auto-approved). 34 runs have none, and 24 of those have nothing over
+          150 m from its road either.
 - [ ] **20.** Publish a DB snapshot after the pilot (`/publish-db ../thunder-bay-address-import`)
       and after each ward. After the pilot: done 2026-12-01,
       [`tool-db-20261201`](https://github.com/skfd/thunder-bay-address-import/releases/tag/tool-db-20261201)
