@@ -201,7 +201,11 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           Balmoral Street keep the City's plain name, even beside OSM's
           East/West and North/South sections.
         - Roads missing from OSM: to be mapped from imagery before their
-          addresses go up.
+          addresses go up. The City's street network
+          (`Street_Network_Feature_Layer`, same ArcGIS org, same Open Data
+          Licence) has Oasis Lane, Vista Lane and Moss Street, but no Kam
+          Street, Langworthy Avenue, 9th Avenue or 15th Avenue at those spots:
+          those 9 addresses are probably City errors, to reject at review.
         - No such road in OSM (34): Oasis Lane 20, Kam Street 6, Vista Lane 4,
           and one each on Moss Street, Langworthy Avenue, 9th and 15th Avenue.
         - 71 more are over 150 m from the OSM road of their own name. Most
