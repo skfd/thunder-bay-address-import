@@ -44,6 +44,28 @@ mapper reviews against imagery and uploads. Group 3's addresses stay out
   178, 180, 181, 182 (24), 192, 194, 195, 228, 231, 232 (18), 236. This frees
   178 (now clean) and 181, 228 and 231 (only far addresses left).
 
+- Group 4, investigated in [street-name-clashes.md](street-name-clashes.md).
+  **Decided 2026-12-19:** the confident verdicts become 16 JOSM files in
+  `data/thunder-bay/josm/clash-2026-12-19/`, loaded as one layer each. These
+  rename OSM's road to the City's name: Granite Road, Edith Avenue, Grand
+  Point Road, Whiskeyjack Crescent, Tuscany Court, Silverstone Court, Raccoon
+  Square, Mount McRae Court and Crescent, Huntsmen Court, John Paterson Drive,
+  Southcliff Place. These split a road and name the City's piece: Fireweed
+  Court, Ruby Court, Lexington Crescent, South Creek Square. Aquamarine Court
+  is a new 27 m spur.
+  - A CanVec address node moves to the new name only if the City has that number
+    on the new street. A CanVec range moves whole, and only when its line runs
+    along the renamed road and one of its end numbers is a City address there.
+  - Left as they are: ranges 384–384 Sandy Beach Road (Grand Point), 300–300
+    Sandy Beach Road (Whiskeyjack) and two `401 John Patterson Drive` nodes,
+    none of which is a City address. The last will point at a road name that no
+    longer exists.
+  - No object is changed by two files, across both folders.
+  - `TARBUTT ST N` became `Tarbutt Street` too (run 222).
+  - Still waiting on the mapper's sign checks: Twin City Crossroad(s), St.
+    Patrick's Square, Fieldstone Place, Shipyard, Blaquier, Brannan, Fortuna
+    Drive, Yonge Court's arms, Greengate, Oak Place.
+
 What frees them, from least to most judgement needed:
 
 1. **Name an unnamed OSM way** (7 names). The City's line runs along a way with
