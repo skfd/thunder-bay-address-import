@@ -68,11 +68,12 @@ The mapper read the signs on Street View ([sign-checks.md](sign-checks.md)):
   - Fortuna Drive (189), split from Baccus Drive.
   - Oak Place (202), newly drawn.
   - Greengate Circle (184–186), with the override `GREENGATE CIRC = Greengate
-    Circle`. The piece split off Falconcrest is renamed, but on 2026-12-19 the
-    loop w75169137 was still "Greengate Crescent" and the north leg w75170466
-    still "Green Gate Circle".
-- **Yonge Court (149, 156):** the T arms are now unnamed `parking_aisle`s, so
-  no OSM road carries Yonge Court.
+    Circle`. The loop w75169137 and the north leg w75170466 were renamed later
+    the same day (checked on the API).
+- **Yonge Court (149, 156):** the T arms are now unnamed `parking_aisle`s. The
+  mapper chose to split Yonge Street at Christina Street West and call the north
+  72 m Yonge Court, as the City draws it: `data/thunder-bay/josm/yonge-2026-12-19/`.
+  The 24 addresses sit along the T arms, 100 m either side of that stub.
 - **St. Patrick's Square (204):** no sign seen. The City skips Red River Road
   numbers 421–487 and gives exactly that range to the Square: both sides of
   Red River Road from High Street to Waverly, plus New Street's north end.
