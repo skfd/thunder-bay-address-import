@@ -14,6 +14,11 @@ West`, `Parkway Drive West` and `Tarbutt Street South` are overrides to OSM's
 plain name (463 addresses re-matched); the per-run table below no longer lists
 them.
 
+**Since 2026-12-19:** Empire Avenue East and Redwood Avenue West are back to the
+City's names (both halves of a split street carry the direction, or neither);
+OSM's plain halves get renamed in the direction changeset. Parkway Drive and
+Tarbutt Street stay plain. See [forum-directions.md](forum-directions.md).
+
 ## What OSM has along the City's line for each name
 
 - **OSM_OTHER_NAME**: OSM has a road there under another name. Either a
