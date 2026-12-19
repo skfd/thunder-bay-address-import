@@ -79,13 +79,17 @@ The mapper read the signs on Street View ([sign-checks.md](sign-checks.md)):
   Red River Road from High Street to Waverly, plus New Street's north end.
   The unnamed lane w75170809 south of Red River Road follows the City's line.
   Picture: `data/thunder-bay/imagery-2026-12-19/st-patricks-square.png`.
+  Decided by the mapper the same day: import with the City's name (exported as
+  `St. Patrick's Square`) and add a `place=square` node of that name in the
+  strip between the two City lines (`data/thunder-bay/josm/st-patricks-2026-12-19/`).
+  Run 204 is freed.
 
 Freed: 165, 184, 185, 186, 189, 202, 226, 227, 234. Look at the far addresses
 at review, because the matching extract predates the mapper's renames.
 
-## Still held: 9 runs
+## Still held: 8 runs
 
-- Yonge Court (149, 156) and St. Patrick's Square (204), decisions pending.
+- Yonge Court (149, 156): the split is waiting to be uploaded.
 - Single cases:
   - Meadpw Place (8, run 187): a City typo, and there's no road.
   - Kingsley (p.a.) Avenue (10, runs 182, 232): no road of that name in Port
