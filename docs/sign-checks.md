@@ -27,3 +27,23 @@ Report per row: the words on the blade, exactly as written (`Twin City Crossroad
 | 19 | Oak Place | at Oak Ave | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.44050,-89.25051) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.44050/-89.25051&photo_overlay=streetside,mapillary,panoramax,kartaview) | Any **Oak Place** blade or signed lane going southeast? None might mean these are Oak Ave lots (run 202) | |
 
 What each answer decides is in [street-name-clashes.md](street-name-clashes.md) § Summary.
+
+## Balmoral Street (added 2026-12-19)
+
+The City has one Balmoral Street, 95 addresses, no direction. OSM splits it into
+five stretches, south to north: plain, **South**, **North**, plain, **North**. If the
+blades say plain Balmoral, the 31 OSM ways get renamed to plain (one changeset).
+If they say N/S, we keep OSM and decide which half each City address is on.
+
+| # | Where on Balmoral | SV | iD | Look for | You saw |
+|---|---|---|---|---|---|
+| 20 | at Victoria Ave E (south end) | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.38413,-89.25813) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.38413/-89.25813&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: plain. Blade says **Balmoral St**, or with **S**/**N**? | |
+| 21 | at Waterloo St N / Dease St | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.38967,-89.25825) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.38967/-89.25825&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM changes here from plain to **South**. Any S on the blade? | |
+| 22 | at Harold Cres | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.39244,-89.25823) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.39244/-89.25823&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: **South**. Does the blade say S? | |
+| 23 | at Forest St | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.39752,-89.25823) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.39752/-89.25823&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM changes here from **South** to **North**. Blades on both sides of Forest? | |
+| 24 | at William St | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.40004,-89.25823) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.40004/-89.25823&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: **North**. Does the blade say N? | |
+| 25 | at Central Ave | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.41185,-89.25822) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.41185/-89.25822&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: **North**. Big intersection; look at the overhead signs too | |
+| 26 | at Beverly St / Lakehead University Dr | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.42102,-89.25290) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.42102/-89.25290&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM changes here from **North** to plain | |
+| 27 | at Oliver Rd | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.42624,-89.25275) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.42624/-89.25275&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: plain. Overhead signs at the lights | |
+| 28 | at Algonquin Ave S | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.43298,-89.25311) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.43298/-89.25311&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM changes here from plain to **North** again | |
+| 29 | at John St (north end) | [SV](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=48.43392,-89.25370) | [iD](https://www.openstreetmap.org/edit?editor=id#map=21.00/48.43392/-89.25370&photo_overlay=streetside,mapillary,panoramax,kartaview) | OSM: **North**. Big intersection; overhead signs | |
