@@ -304,6 +304,13 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           as `highway=proposed` (changesets 193490808, 193490832, 193490846,
           checked). Run 180 joins the far list: 47 ready, 39 far-only, 8
           McKellar, 18 held.
+        - Sign checks and single cases (2026-12-19,
+          [docs/sign-checks.md](docs/sign-checks.md),
+          [docs/single-cases.md](docs/single-cases.md)): overrides for Twin City
+          Crossroads, Shipyard Road, Blaquier Street, Greengate Circle and
+          Meadow Place. The mapper fixed Fieldstone, Brannan, Fortuna, Greengate
+          and Oak in OSM and uploaded Yonge Court and the St. Patrick's Square
+          node. 14 addresses skipped with `skip-for-now` notes. No run held.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address

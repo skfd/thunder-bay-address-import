@@ -94,9 +94,11 @@ See [single-cases.md](single-cases.md): Meadow Place (187) and Highway 11-17
 Burwood Drive 315 and 9th Avenue 852 (195) are skipped with `skip-for-now`
 notes. Freed: 182, 187, 195, 205, 232, 236.
 
-## Still held: 2 runs
+## Still held: none
 
-- Yonge Court (149, 156): free once the split is uploaded.
+Yonge Court is in OSM (w1595696547, changeset 193491930) and so is the St.
+Patrick's Square node (n14503245210, changeset 193492070), both checked on the
+API on 2026-12-19. Every run 125–236 can be imported.
 
 ## History: the 42 runs held on 2026-12-18
 
