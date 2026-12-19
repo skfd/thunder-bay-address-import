@@ -108,13 +108,11 @@ unit = "number-after-hyphen"
 # Case only, like MacDonell.
 "MACDOUGALL ST" = "MacDougall Street"
 # A direction OSM's roads don't carry: OSM's plain name wins (decided by the
-# mapper 2026-12-18). The CanVec range endpoints say the same. The other halves
-# keep their direction, so no two addresses merge: EMPIRE AVE W (3 addresses on
-# an unnamed way; 234 exists on both halves) and REDWOOD AVE E (OSM has
-# Redwood Avenue East). TARBUTT ST N (1 address, 300; no 300 on the South
-# side) followed the same day.
-"EMPIRE AVE E" = "Empire Avenue"
-"REDWOOD AVE W" = "Redwood Avenue"
+# mapper 2026-12-18), unless the street has two halves. Then both halves keep
+# the City's direction, never one plain and one directional (mapper,
+# 2026-12-19): Empire Avenue East/West and Redwood Avenue East/West stay as the
+# City has them, and OSM's plain roads get the direction. Parkway Drive has no
+# East. Tarbutt goes plain on both halves (300 North has no twin on the South).
 "PARKWAY DR W" = "Parkway Drive"
 "TARBUTT ST S" = "Tarbutt Street"
 "TARBUTT ST N" = "Tarbutt Street"

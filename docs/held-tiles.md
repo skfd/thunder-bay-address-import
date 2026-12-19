@@ -100,6 +100,19 @@ Yonge Court is in OSM (w1595696547, changeset 193491930) and so is the St.
 Patrick's Square node (n14503245210, changeset 193492070), both checked on the
 API on 2026-12-19. Every run 125–236 can be imported.
 
+## Split streets: both halves or neither (2026-12-19)
+
+The mapper's rule: a street split in two carries the direction on both halves
+or on neither. The `EMPIRE AVE E` and `REDWOOD AVE W` overrides are gone, so
+352 addresses re-matched as Empire Avenue East and Redwood Avenue West. 315
+Empire (Kingsway Park school) and 600 Redwood (St. Francis school) are already
+in OSM and were rejected. **Runs 154, 155, 157, 160, 214, 215, 218, 219, 220
+and 222 wait for the direction changeset**
+(`data/thunder-bay/josm/directions-2026-12-19/Split streets.osm`: 39 road
+renames for Empire, Redwood, Ford, Lillie, Riverview and Atlantic, and 141
+`addr:street` changes). Balmoral waits for the sign check (rows 20–29 in
+[sign-checks.md](sign-checks.md)). See [forum-directions.md](forum-directions.md).
+
 ## History: the 42 runs held on 2026-12-18
 
 **Decided 2026-12-18:** groups 1–2 get one JOSM changeset per street, which the

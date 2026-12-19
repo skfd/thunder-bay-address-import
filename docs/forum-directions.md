@@ -5,24 +5,30 @@ The City's address data has 108 street names that end in a direction, covering
 (Arthur Street West, Victoria Avenue East, High Street North and so on), and
 those go in exactly as the City writes them.
 
-Five names differ: the City adds a direction that OSM's road doesn't carry. For
-these we follow **OSM's road name**, except where dropping the direction would
-make two addresses identical:
+The rule for the rest: **a street split into two halves carries the direction
+on both halves or on neither**, never one plain half and one directional half.
+Where only one half exists, or the halves don't need telling apart, OSM's plain
+road name is kept.
 
-| City name | Addresses | OSM road | CanVec address points already in OSM | We use | Why |
-|---|---|---|---|---|---|
-| Empire Avenue East | 170 (110–561) | Empire Avenue | 58 say "Empire Avenue" | **Empire Avenue** | Road and existing points agree on the plain name |
-| Empire Avenue West | 3 (218–252) | was unnamed; named Empire Avenue West | none | **Empire Avenue West** | 234 exists on both halves, so the plain name would give two "234 Empire Avenue" |
-| Redwood Avenue West | 182 (101–672) | Redwood Avenue | 48 say "Redwood Avenue", 4 "Redwood Avenue West" | **Redwood Avenue** | Road and most points use the plain name |
-| Redwood Avenue East | 18 (2609–2833) | Redwood Avenue East | 5, tagged "Redwood Avenue West" but with East numbers (a CanVec error) | **Redwood Avenue East** | OSM already has the road under this name |
-| Parkway Drive West | 65 (370–561) | Parkway Drive | 13 say "Parkway Drive" | **Parkway Drive** | There is no Parkway Drive East, so the direction tells nothing apart |
-| Tarbutt Street South | 46 (230–1412) | Tarbutt Street | 26 say "Tarbutt Street" | **Tarbutt Street** | Road and points use the plain name |
-| Tarbutt Street North | 1 (300) | Tarbutt Street | none | **Tarbutt Street** | Same road; no 300 on the South side, so no duplicate |
+| Street | City has | OSM roads had | We use | Why |
+|---|---|---|---|---|
+| Empire Avenue | East 170, West 3 | plain, plus a 50 m "Empire Avenue West" | **East and West** | Number 234 exists on both halves, so plain would make two identical addresses. 15 plain road ways renamed to Empire Avenue East |
+| Redwood Avenue | East 18, West 182 | plain, plus "Redwood Avenue East" | **East and West** | OSM already had East, so the plain half becomes West (13 ways) |
+| Tarbutt Street | North 1, South 46 | plain only | **plain on both** | The numbers don't overlap and OSM's road was plain from end to end |
+| Parkway Drive | West 65, no East | plain | **plain** | Not a pair: there is no East to tell it apart from |
+| Ford Street | North 39, South 42 | North, South, plus a plain stretch on the South half | **North and South** | 6 plain ways renamed to Ford Street South |
+| Lillie Street | North 5, South 11 | North, South, plus a plain stretch on the South half | **North and South** | 1 way renamed to Lillie Street South |
+| Riverview Drive | East 7, West 90 | East, West, plus a plain stretch on the West half | **East and West** | 2 ways renamed to Riverview Drive West |
+| Atlantic Avenue | plain only, 26 | plain, plus a 170 m "Atlantic Avenue West" | **plain** | The City has one Atlantic Avenue; 2 ways renamed to plain |
+| Balmoral Street | plain only, 95 | plain, South, North, plain, North in five stretches | *checking the street signs first* | 31 ways would need renaming either way |
 
-The CanVec points are the address range endpoints from the 2010 CanVec import.
-They use the same plain names as OSM's roads.
+Existing OSM addresses on these streets (mostly the 2010 CanVec range
+endpoints, plus two schools) get the same name as their half of the road: 141
+`addr:street` changes, decided by the nearest City street line. Five CanVec
+points on Redwood said "West" but sit on the East half with East numbers; they
+become Redwood Avenue East.
 
-How it's done: the import tool has a per-city table of street-name overrides,
-and these five map the City's name to OSM's. If someone finds a street sign
-that says otherwise, it's a one-line change and those addresses get re-matched
-before upload.
+How it's done: the import tool keeps a per-city table of street-name overrides
+(here Tarbutt and Parkway go plain), and the road and existing-address renames
+are one reviewed changeset in JOSM. If a street sign says otherwise, both are
+easy to change before upload.
