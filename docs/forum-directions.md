@@ -20,8 +20,7 @@ make two addresses identical:
 | Tarbutt Street North | 1 (300) | Tarbutt Street | none | **Tarbutt Street** | Same road; no 300 on the South side, so no duplicate |
 
 The CanVec points are the address range endpoints from the 2010 CanVec import.
-They follow OSM's road names, so the plain names have been in OSM for about 15
-years without anyone changing them.
+They use the same plain names as OSM's roads.
 
 How it's done: the import tool has a per-city table of street-name overrides,
 and these five map the City's name to OSM's. If someone finds a street sign
