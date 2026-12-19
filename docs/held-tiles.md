@@ -108,10 +108,9 @@ or on neither. The `EMPIRE AVE E` and `REDWOOD AVE W` overrides are gone, so
 Empire (Kingsway Park school) and 600 Redwood (St. Francis school) are already
 in OSM and were rejected. **Runs 154, 155, 157, 160, 214, 215, 218, 219, 220
 and 222 wait for the direction changeset**
-(`data/thunder-bay/josm/directions-2026-12-19/Split streets.osm`: 39 road
-renames for Empire, Redwood, Ford, Lillie, Riverview and Atlantic, and 141
-`addr:street` changes). Balmoral waits for the sign check (rows 20–29 in
-[sign-checks.md](sign-checks.md)). See [forum-directions.md](forum-directions.md).
+(`data/thunder-bay/josm/directions-2026-12-19/`, one file per street: Empire,
+Redwood, Ford, Lillie, Riverview, Atlantic and Balmoral; 70 road renames and 158
+`addr:street` changes). The Balmoral signs all say plain (sign checks 20–29). See [forum-directions.md](forum-directions.md).
 
 ## History: the 42 runs held on 2026-12-18
 

@@ -12,8 +12,7 @@ road name is kept. The table also covers streets the City names consistently
 but where OSM's own road names were mixed.
 
 The road renames below follow the City's street lines and address data; we
-checked the street signs only where they were in doubt (Balmoral is still being
-checked).
+checked the street signs only where they were in doubt.
 
 | Street | City has | OSM roads had | We use | Why |
 |---|---|---|---|---|
@@ -25,15 +24,15 @@ checked).
 | Lillie Street | North 5, South 11 | North, South, plus a plain stretch on the South half | **North and South** | 1 way gets renamed to Lillie Street South |
 | Riverview Drive | East 7, West 90 | East, West, plus a plain stretch on the West half | **East and West** | 2 ways get renamed to Riverview Drive West |
 | Atlantic Avenue | plain only, 26 | plain, plus a 170 m "Atlantic Avenue West" | **plain** | The City has one Atlantic Avenue; 2 ways get renamed to plain |
-| Balmoral Street | plain only, 95 | plain, South, North, plain, North in five stretches | *checking the street signs first* | Plain means renaming the 31 North/South ways; North/South means renaming the 13 plain ones |
+| Balmoral Street | plain only, 95 | plain, South, North, plain, North in five stretches | **plain** | The City has one Balmoral Street, numbered 110–1600 straight through. 31 North/South ways get renamed |
 
 Existing OSM addresses on these streets (mostly the 2010 CanVec range
-endpoints, two schools and six building nodes) get the same name as their half of the road: 141
+endpoints, two schools and six building nodes) get the same name as their half of the road: 158
 `addr:street` changes, decided by the nearest City street line. Five CanVec
 points on Redwood said "West" but sit on the East half with East numbers; they
 become Redwood Avenue East.
 
 How it's done: the import tool keeps a per-city table of street-name overrides
 (here Tarbutt and Parkway go plain), and the road and existing-address renames
-are one reviewed changeset in JOSM. If a street sign says otherwise, both are
+are one changeset per street, each saying why. If a street sign says otherwise, both are
 easy to change before upload.
