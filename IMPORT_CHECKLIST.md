@@ -265,9 +265,9 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           2026-12-18 as `data/thunder-bay/josm/street-typos-2026-12-18.osm`
           (6 roads, plus `addr:street` on the 14 CanVec endpoints and 1
           building that carry the Riverveiw typo), to open in JOSM and upload
-          from `skfd`. Loaded in JOSM 2026-12-18 through remote control;
-          waiting for the mapper's review and upload. Run 212 is held only
-          for this.
+          from `skfd`. **Uploaded 2026-12-18, changeset 193489567**: 21
+          changes, comment and source as prepared, every object checked on the
+          API.
         - Directions the City has and OSM's roads don't (Empire Avenue East
           170, Redwood Avenue West 182, Parkway Drive West 65, Tarbutt Street
           South 46): the CanVec range endpoints follow OSM's roads (Empire

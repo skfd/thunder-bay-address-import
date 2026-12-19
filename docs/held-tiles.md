@@ -1,0 +1,69 @@
+# Which tiles are held, and what frees each (2026-12-18)
+
+From `onboarding/street_name_check.py 125 236`. It uses the 2026-12-16 extract, so
+names mapped or fixed in OSM since then (Oasis Lane, Vista Lane, Moss Street,
+Riverview Drive West, Longbow Crescent, Foothill Drive) are counted as fixed.
+Runs 1–114 are superseded and not listed.
+
+## Ready: 44 runs
+
+No street name without an OSM road, and nothing over 150 m from its road:
+125 126 128 137 138 139 142 143 145 150 151 153 155 157 158 159 162 163 172 173
+179 193 198 200 201 203 206 207 208 209 210 212 213 214 215 216 217 219 220 223
+224 229 230 235.
+
+Names fine, but some addresses over 150 m from their road. Look at those at
+review: 127 136 140 152 154 160 164 166 169 171 176 190 197 199 211 221 225
+233.
+
+## McKellar: decided already
+
+- 129, 130 and 133 only have `Pacific Avenue`, where the City's name was kept
+  (2026-12-17).
+- 131, 132, 134, 135 and 141 only have the 12 known rejects (9th Avenue, 15th
+  Avenue, Kam Street, Langworthy Avenue; see the checklist).
+
+## Held: 42 runs outside McKellar
+
+What frees them, from least to most judgement needed:
+
+1. **Name an unnamed OSM way** (7 names). The City's line runs along a way with
+   no name. Bishop Court (167, 170), Deer Court (194), Derek Burney Drive and
+   Place (191, 192), Empire Avenue West (156), Gabriella Court (196), Ryerson
+   Place (218).
+2. **Draw a missing road from the City's street network** (14 names): Bowman,
+   Machray and Pennington Avenue (144, 148), Burr Street (146, 147), Colville
+   Avenue (180, 182), Kingsley Avenue (161), Mount Vista Drive, Ouimet Drive,
+   Rockcliff Crescent and Drive and Southcliff Avenue (186), Renfrew Road (174),
+   Sparrow Drive (188), Wilen Road (183). **Extend a partly mapped road** (3):
+   Point Place and 110th Avenue (161), Topaz Crescent (177).
+3. **Probably unbuilt streets** (25 names, about 175 addresses). There is
+   no road of the name in either the City's street network or OSM. About half
+   of these addresses are `City Owned` (3% citywide), which suggests lots on
+   unopened road allowances: 107th–115th Street, Horace, Roy and Terence Street
+   (161), Antonia, Brighton, Cecil, Jackson, Penrose and Sterling (180–182),
+   Toronto Street (194), Kitchener and Scott Street (192), 14th Avenue (195),
+   Frederick, Granby, Nipissing and Ottawa Avenue, Strathy (228–236), Parsonage
+   (178). Separate cases: `Highway 11-17` (5, run 236, OSM uses another
+   name), `Burwood Drive` (1; the City network and OSM have Burwood Road),
+   `Kingsley (p.a.) Avenue` (10), `St. John Street` (2, run 205), and `Meadpw
+   Place` (8, run 187; a City typo for Meadow Place).
+4. **OSM has the road under another name** (the City's line runs along it):
+   - Spelling or suffix, which the signs settle: Mount McRae / McCrae Court
+     and Crescent (28, 187), Huntsmen / Huntsman Court (8, 168), John Paterson
+     / Patterson Drive (3, 191), Brannan / Brannon Lane (5, 184, 186), Twin
+     City Crossroad / Crossroads (10, 165), Blaquier Avenue / Street (8, 226,
+     227), Shipyard Drive / Road (8, 234), Greengate Circ / Greengate
+     Crescent or Green Gate Circle (33, 184–186), Tarbutt Street North (1,
+     222).
+   - Court or Place beside the main road's name: OSM may lack the spur or
+     run the main road's way over it. Fireweed Court (16, 167, 168), Ruby,
+     Silverstone and Aquamarine Court (21, 177), Tuscany Court (14, 180),
+     Fieldstone Place and South Creek Square (21, 195), Yonge Court (24, 149,
+     156), Oak Place (6, 202), Southcliff Place (7, 186), Raccoon Square (5,
+     194).
+   - A different name altogether: Granite Road on OSM's Paquette Road (50,
+     165, 167, 175), Grand Point Road and Whiskeyjack Crescent on Sandy Beach
+     Road (29, 161), Lexington Crescent on Summerhill Drive (27, 195), Edith
+     Avenue on Arnold Avenue (12, 182), Fortuna Drive on Baccus Drive (6, 189),
+     St. Patrick's Square on Red River Road (18, 204).
