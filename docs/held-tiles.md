@@ -110,7 +110,11 @@ in OSM and were rejected. **Runs 154, 155, 157, 160, 214, 215, 218, 219, 220
 and 222 wait for the direction changeset**
 (`data/thunder-bay/josm/directions-2026-12-19/`, one file per street: Empire,
 Redwood, Ford, Lillie, Riverview, Atlantic and Balmoral; 70 road renames and 158
-`addr:street` changes). The Balmoral signs all say plain (sign checks 20–29). See [forum-directions.md](forum-directions.md).
+`addr:street` changes). The Balmoral signs all say plain (sign checks 20–29).
+
+**Uploaded 2026-12-19** (Balmoral 193493272, Atlantic 193493283, Riverview 193493301, Lillie 193493307, Ford 193493349, Redwood 193493371, Empire 193493381), every object checked on the API, and a live
+scan along each street found no plain or mixed name left. The ten runs are free
+again: nothing is held. See [forum-directions.md](forum-directions.md).
 
 ## History: the 42 runs held on 2026-12-18
 

@@ -319,7 +319,8 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           155, 157, 160, 214, 215, 218, 219, 220 and 222 wait for the direction
           changesets** (one per street, Balmoral included since its signs all
           say plain: 70 road renames, 158 `addr:street` changes, in
-          `data/thunder-bay/josm/directions-2026-12-19/`). Backup: `data/thunder-bay/pre-empire-redwood-2026-12-19.db`.
+          `data/thunder-bay/josm/directions-2026-12-19/`). **Uploaded 2026-12-19**
+          (Balmoral 193493272, Atlantic 193493283, Riverview 193493301, Lillie 193493307, Ford 193493349, Redwood 193493371, Empire 193493381); checked on the API, no run held. Backup: `data/thunder-bay/pre-empire-redwood-2026-12-19.db`.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address
