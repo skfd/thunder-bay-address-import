@@ -32,6 +32,10 @@ Look at the addresses over 150 m from their road at review: 127 136 140 144
   (2026-12-17).
 - 131, 132, 134, 135 and 141 only have the 12 known rejects (9th Avenue, 15th
   Avenue, Kam Street, Langworthy Avenue; see the checklist).
+- Rejected in the database 2026-12-19, so none can upload by accident: Kam
+  Street 6, Langworthy Avenue 160, 15th Avenue 541, 9th Avenue 561. Also 675
+  Riverview Drive West (run 212) and 2818 Redwood Avenue East (run 217, already
+  in OSM as CanVec node 888989016 once its street was corrected).
 
 ## Proposed roads: import (decided 2026-12-19)
 
