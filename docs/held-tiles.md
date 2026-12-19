@@ -87,16 +87,16 @@ The mapper read the signs on Street View ([sign-checks.md](sign-checks.md)):
 Freed: 165, 184, 185, 186, 189, 202, 226, 227, 234. Look at the far addresses
 at review, because the matching extract predates the mapper's renames.
 
-## Still held: 8 runs
+## Single cases decided (2026-12-19)
 
-- Yonge Court (149, 156): the split is waiting to be uploaded.
-- Single cases:
-  - Meadpw Place (8, run 187): a City typo, and there's no road.
-  - Kingsley (p.a.) Avenue (10, runs 182, 232): no road of that name in Port
-    Arthur.
-  - Highway 11-17 (5, run 236).
-  - St. John Street (2, run 205).
-  - Burwood Drive and 9th Avenue (1 each, run 195; Fieldstone in 195 is done).
+See [single-cases.md](single-cases.md): Meadow Place (187) and Highway 11-17
+(236) are imported; St. John Street (205) too. Kingsley (P.A.) Avenue (182, 232),
+Burwood Drive 315 and 9th Avenue 852 (195) are skipped with `skip-for-now`
+notes. Freed: 182, 187, 195, 205, 232, 236.
+
+## Still held: 2 runs
+
+- Yonge Court (149, 156): free once the split is uploaded.
 
 ## History: the 42 runs held on 2026-12-18
 

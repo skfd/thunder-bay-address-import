@@ -15,5 +15,31 @@ tracker started in June.
 | 5 | **Burwood Drive** (195) | 1: 315, "Address Only" | In forest north of Oliver Road. Burwood **Road** (101–298) ends at Oliver Road from the south | **New in Nov** (record 76853, among the newest) | **Wait for the next City feed**: probably a typo for Burwood Road, or a brand-new street · override to Burwood Road | [OSM](https://www.openstreetmap.org/?mlat=48.42046&mlon=-89.28138#map=18/48.42046/-89.28138) · `single-5-burwood.png` |
 | 6 | **9th Avenue** (195; 561 in run 131 is already a known reject) | 1 here: 852, City-owned | At the woods' edge beside the small 8th/10th Avenue cluster, by a vacant field. There is no 9th Avenue anywhere | Old records, no street line | **Leave out**, matching 561 · import anyway | [OSM](https://www.openstreetmap.org/?mlat=48.41279&mlon=-89.26386#map=18/48.41279/-89.26386) · `single-6-9th-avenue.png` |
 
-"Wait" means rejecting these addresses in the current run so the rest of the run
-can go. The monthly maintenance brings them back if the City still lists them.
+## Decided by the mapper (2026-12-19)
+
+1. Meadpw Place: import as **Meadow Place** (override in `config.toml`), with
+   no road drawn for now.
+2. Kingsley (P.A.) Avenue: skipped for now.
+3. Highway 11-17: imported as is (`Highway 11-17`).
+4. St. John Street: imported as is (`St. John Street`).
+5. Burwood Drive 315: skipped for now.
+6. 9th Avenue 852: skipped for now (and 561 in run 131 with it).
+
+## How a skip is tracked
+
+A skip is a rejection of the candidate inside its run: `review.resolve(...,
+"REJECTED", note=...)`. It writes a `review_items` row (status `REJECTED`, the
+note) and a `REVIEW_REJECTED` audit event. Nothing else remembers it. The
+monthly maintenance only takes addresses that are **new** to the City feed (by
+first appearance, so an attribute edit doesn't count), so a skipped address
+the City leaves alone never comes back by itself. To find them again, every
+skip carries a note that starts with `skip-for-now`:
+
+```sql
+SELECT r.run_id, c.housenumber, c.street_raw, r.note
+FROM review_items r JOIN candidates c USING (run_id, candidate_id)
+WHERE r.status = 'REJECTED' AND r.note LIKE 'skip-for-now%';
+```
+
+To bring one back, reopen it (`review.resolve(run, cid, "OPEN")`) in a run
+that isn't uploaded yet, or add it to a later run by hand.

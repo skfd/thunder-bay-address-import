@@ -125,6 +125,10 @@ unit = "number-after-hyphen"
 "SHIPYARD DR" = "Shipyard Road"
 "BLAQUIER AVE" = "Blaquier Street"
 "GREENGATE CIRC" = "Greengate Circle"
+# New in the 2026-11-25 feed, a cul-de-sac being graded off 15th Side Road. No
+# Meadow street exists anywhere in the City data; the mapper took it as a typo
+# (2026-12-19). Drop this once the City fixes the name.
+"MEADPW PL" = "Meadow Place"
 
 [units]
 # Only the 14 Caribou Cres rows carry a unit. Sequential 1..5 at door spacing,
