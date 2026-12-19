@@ -33,15 +33,31 @@ Look at the addresses over 150 m from their road at review: 127 136 140 144
 - 131, 132, 134, 135 and 141 only have the 12 known rejects (9th Avenue, 15th
   Avenue, Kam Street, Langworthy Avenue; see the checklist).
 
-## Still held: 19 runs
+## Proposed roads: import (decided 2026-12-19)
+
+Colville Avenue (16, runs 180, 182), Southcliff Avenue (15, run 186), Arnold
+Avenue (2, run 182) and Heathcliff Drive past OSM's 40 m stub (36, run 186)
+are lots on old registered plans: their City record numbers sit among
+Hawkridge Drive's and Edith Avenue's, not with new streets like Aquamarine
+Drive (72k+). Bing, Esri, Esri Clarity and Mapbox show an empty field at
+Heathcliff/Southcliff and forest at Colville and Arnold. The exceptions are
+188 Arnold, a house (way 372894599, no address in OSM); 376 Colville, an
+outbuilding; and 370 Colville, trailers. Annotated screenshots are in
+`data/thunder-bay/imagery-2026-12-19/`.
+
+The mapper decided to import the addresses anyway and to map the roads as
+`highway=proposed` + `proposed=residential` from the City's line, which
+`build_roads.py --proposed` writes to `data/thunder-bay/josm/proposed-2026-12-19/`
+(3 files). Colville's addresses east of Belton Street (146–271) have no City
+line, so no road is drawn there. Run 180 is ready once the roads are uploaded.
+Runs 182 and 186 still wait on Kingsley (p.a.) and Greengate.
+
+## Still held: 18 runs
 
 - Waiting on the mapper's sign checks: Yonge Court (149, 156), Twin City
   Crossroad (165), Greengate Circ and Brannan Lane (184–186), Fortuna Drive
   (189), Fieldstone Place (195), Oak Place (202), St. Patrick's Square (204),
   Blaquier Avenue (226, 227), Shipyard Drive (234).
-- On roads the City marks as proposed, with nothing in OSM: Colville Avenue
-  (16, runs 180, 182), Southcliff Avenue (15, run 186), Arnold Avenue (2, run
-  182; OSM's old Arnold Avenue was Edith Avenue).
 - Single cases: Meadpw Place (8, run 187; a City typo, no road), Kingsley
   (p.a.) Avenue (10, runs 182, 232; no road of that name in Port Arthur),
   Highway 11-17 (5, run 236), St. John Street (2, run 205), and Burwood Drive
