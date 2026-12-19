@@ -1,20 +1,30 @@
-# Which tiles are held, and what frees each (2026-12-18)
+# Which tiles are held, and what frees each (2026-12-19)
 
-From `onboarding/street_name_check.py 125 236`. It uses the 2026-12-16 extract, so
-names mapped or fixed in OSM since then (Oasis Lane, Vista Lane, Moss Street,
-Riverview Drive West, Longbow Crescent, Foothill Drive) are counted as fixed.
-Runs 1–114 are superseded and not listed.
+From `onboarding/street_name_check.py 125 236`, run 2026-12-19 against the city
+clip of the 2026-12-16 extract with the mapper's 45 changesets since then
+applied (Geofabrik's file doesn't have them yet). Rejected addresses don't
+count. Runs 1–114 are superseded and not listed.
 
-## Ready: 44 runs
+All 35 JOSM layers of 2026-12-18/19 are in OSM, checked object by object on
+the API: changesets 193489819–193490092 (roads) and 193490190–193490495
+(names). 988 addresses on names with no OSM road went down to 244.
+
+## Ready: 47 runs
 
 No street name without an OSM road, and nothing over 150 m from its road:
-125 126 128 137 138 139 142 143 145 150 151 153 155 157 158 159 162 163 172 173
-179 193 198 200 201 203 206 207 208 209 210 212 213 214 215 216 217 219 220 223
-224 229 230 235.
+125 126 128 137 138 139 142 143 145 150 151 153 155 157 158 159 162 163 170 172
+173 178 179 193 196 198 200 201 203 206 207 208 209 210 212 214 215 216 217 218
+219 220 223 224 229 230 235.
 
-Names fine, but some addresses over 150 m from their road. Look at those at
-review: 127 136 140 152 154 160 164 166 169 171 176 190 197 199 211 221 225
-233.
+In run 212, reject 675 Riverview Drive West at review: it is in review because
+the building beside it said `Riverveiw`, and since changeset 193489567 that
+building carries the address.
+
+## Names fine, some addresses far: 38 runs
+
+Look at the addresses over 150 m from their road at review: 127 136 140 144
+146 147 148 152 154 160 161 164 166 167 168 169 171 174 175 176 177 181 183 188
+190 191 192 194 197 199 211 213 221 222 225 228 231 233.
 
 ## McKellar: decided already
 
@@ -23,7 +33,21 @@ review: 127 136 140 152 154 160 164 166 169 171 176 190 197 199 211 221 225
 - 131, 132, 134, 135 and 141 only have the 12 known rejects (9th Avenue, 15th
   Avenue, Kam Street, Langworthy Avenue; see the checklist).
 
-## Held: 42 runs outside McKellar
+## Still held: 19 runs
+
+- Waiting on the mapper's sign checks: Yonge Court (149, 156), Twin City
+  Crossroad (165), Greengate Circ and Brannan Lane (184–186), Fortuna Drive
+  (189), Fieldstone Place (195), Oak Place (202), St. Patrick's Square (204),
+  Blaquier Avenue (226, 227), Shipyard Drive (234).
+- On roads the City marks as proposed, with nothing in OSM: Colville Avenue
+  (16, runs 180, 182), Southcliff Avenue (15, run 186), Arnold Avenue (2, run
+  182; OSM's old Arnold Avenue was Edith Avenue).
+- Single cases: Meadpw Place (8, run 187; a City typo, no road), Kingsley
+  (p.a.) Avenue (10, runs 182, 232; no road of that name in Port Arthur),
+  Highway 11-17 (5, run 236), St. John Street (2, run 205), and Burwood Drive
+  and 9th Avenue (1 each, run 195).
+
+## History: the 42 runs held on 2026-12-18
 
 **Decided 2026-12-18:** groups 1–2 get one JOSM changeset per street, which the
 mapper reviews against imagery and uploads. Group 3's addresses stay out

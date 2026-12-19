@@ -289,6 +289,15 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           the typo rename is uploaded. Names now fine but some far addresses:
           152, 154, 160. Still held for other names: 147 (Burr Street), 218
           (Ryerson Place), 222 (Tarbutt Street North).
+        - Held tiles worked through 2026-12-18/19
+          ([docs/held-tiles.md](docs/held-tiles.md)): 183 addresses on unbuilt
+          streets rejected; 35 JOSM changesets uploaded by the mapper and
+          checked (19 roads drawn or named from the City's network, 16 names
+          set to the City's after
+          [docs/street-name-clashes.md](docs/street-name-clashes.md)).
+          Tarbutt Street North became plain Tarbutt Street. Now 47 runs ready,
+          38 with only far addresses to look at, 8 McKellar runs with known
+          decisions, 19 still held.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address
