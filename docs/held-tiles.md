@@ -25,6 +25,25 @@ review: 127 136 140 152 154 160 164 166 169 171 176 190 197 199 211 221 225
 
 ## Held: 42 runs outside McKellar
 
+**Decided 2026-12-18:** groups 1–2 get one JOSM changeset per street, which the
+mapper reviews against imagery and uploads. Group 3's addresses stay out
+(rejected). Group 4 is investigated first, then the mapper checks the signs.
+
+- Groups 1–2: 19 files in `data/thunder-bay/josm/roads-2026-12-18/`, loaded
+  into JOSM as one layer each. The Rockcliff subdivision is one file (with
+  Rock Point Drive, which no address uses yet), so its junctions connect. Only
+  segments the City marks as built are drawn. **Colville Avenue (16
+  addresses) and Southcliff Avenue (15) are entirely `PROPOSED LOCAL ROAD`,
+  so nothing was drawn**, and so are parts of Mount Vista, Ouimet, Rockcliff
+  and Topaz. The way named Gabriella Court is split where the City's court
+  ends. Kingsley Avenue (348 m) and 110th Avenue (339 m) serve one address
+  each, in the area of the unbuilt streets below; check them on imagery
+  first. No OSM way is changed by more than one file.
+- Group 3: 183 addresses rejected (`review.resolve`, with the decision as the
+  note; backup in `data/thunder-bay/pre-unbuilt-2026-12-18/`). Runs 161 (100),
+  178, 180, 181, 182 (24), 192, 194, 195, 228, 231, 232 (18), 236. This frees
+  178 (now clean) and 181, 228 and 231 (only far addresses left).
+
 What frees them, from least to most judgement needed:
 
 1. **Name an unnamed OSM way** (7 names). The City's line runs along a way with
