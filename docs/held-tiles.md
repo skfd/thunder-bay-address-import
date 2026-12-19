@@ -20,10 +20,10 @@ In run 212, reject 675 Riverview Drive West at review: it is in review because
 the building beside it said `Riverveiw`, and since changeset 193489567 that
 building carries the address.
 
-## Names fine, some addresses far: 38 runs
+## Names fine, some addresses far: 39 runs
 
 Look at the addresses over 150 m from their road at review: 127 136 140 144
-146 147 148 152 154 160 161 164 166 167 168 169 171 174 175 176 177 181 183 188
+146 147 148 152 154 160 161 164 166 167 168 169 171 174 175 176 177 180 181 183 188
 190 191 192 194 197 199 211 213 221 222 225 228 231 233.
 
 ## McKellar: decided already
@@ -49,7 +49,9 @@ The mapper decided to import the addresses anyway and to map the roads as
 `highway=proposed` + `proposed=residential` from the City's line, which
 `build_roads.py --proposed` writes to `data/thunder-bay/josm/proposed-2026-12-19/`
 (3 files). Colville's addresses east of Belton Street (146–271) have no City
-line, so no road is drawn there. Run 180 is ready once the roads are uploaded.
+line, so no road is drawn there. Uploaded 2026-12-19 and checked on the API:
+changesets 193490808 (Heathcliff/Southcliff), 193490832 (Colville), 193490846
+(Arnold). Run 180 moved to the far list above.
 Runs 182 and 186 still wait on Kingsley (p.a.) and Greengate.
 
 ## Still held: 18 runs

@@ -298,6 +298,12 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           Tarbutt Street North became plain Tarbutt Street. Now 47 runs ready,
           38 with only far addresses to look at, 8 McKellar runs with known
           decisions, 19 still held.
+        - Proposed roads (2026-12-19): no building on the imagery for most of
+          the 69 addresses on Colville, Southcliff, Arnold and Heathcliff's
+          extension, but the mapper decided to import them and drew the roads
+          as `highway=proposed` (changesets 193490808, 193490832, 193490846,
+          checked). Run 180 joins the far list: 47 ready, 39 far-only, 8
+          McKellar, 18 held.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address
