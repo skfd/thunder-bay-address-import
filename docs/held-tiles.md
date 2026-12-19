@@ -54,16 +54,44 @@ changesets 193490808 (Heathcliff/Southcliff), 193490832 (Colville), 193490846
 (Arnold). Run 180 moved to the far list above.
 Runs 182 and 186 still wait on Kingsley (p.a.) and Greengate.
 
-## Still held: 18 runs
+## Sign checks done (2026-12-19)
 
-- Waiting on the mapper's sign checks: Yonge Court (149, 156), Twin City
-  Crossroad (165), Greengate Circ and Brannan Lane (184–186), Fortuna Drive
-  (189), Fieldstone Place (195), Oak Place (202), St. Patrick's Square (204),
-  Blaquier Avenue (226, 227), Shipyard Drive (234).
-- Single cases: Meadpw Place (8, run 187; a City typo, no road), Kingsley
-  (p.a.) Avenue (10, runs 182, 232; no road of that name in Port Arthur),
-  Highway 11-17 (5, run 236), St. John Street (2, run 205), and Burwood Drive
-  and 9th Avenue (1 each, run 195).
+The mapper read the signs on Street View ([sign-checks.md](sign-checks.md)):
+
+- **OSM's name is right, so the City's name is overridden in `config.toml`:**
+  Twin City Crossroads (165), Shipyard Road (234), Blaquier Street (226, 227).
+  The 59 addresses were re-matched (backup `data/thunder-bay/pre-signs-2026-12-19.db`).
+- **The City's name is right; the mapper fixed OSM by hand:**
+  - Fieldstone Place (195).
+  - Brannan Lane (184, 186). The westmost sign says Brannan, the next one
+    Brannon, the next two Brannan.
+  - Fortuna Drive (189), split from Baccus Drive.
+  - Oak Place (202), newly drawn.
+  - Greengate Circle (184–186), with the override `GREENGATE CIRC = Greengate
+    Circle`. The piece split off Falconcrest is renamed, but on 2026-12-19 the
+    loop w75169137 was still "Greengate Crescent" and the north leg w75170466
+    still "Green Gate Circle".
+- **Yonge Court (149, 156):** the T arms are now unnamed `parking_aisle`s, so
+  no OSM road carries Yonge Court.
+- **St. Patrick's Square (204):** no sign seen. The City skips Red River Road
+  numbers 421–487 and gives exactly that range to the Square: both sides of
+  Red River Road from High Street to Waverly, plus New Street's north end.
+  The unnamed lane w75170809 south of Red River Road follows the City's line.
+  Picture: `data/thunder-bay/imagery-2026-12-19/st-patricks-square.png`.
+
+Freed: 165, 184, 185, 186, 189, 202, 226, 227, 234. Look at the far addresses
+at review, because the matching extract predates the mapper's renames.
+
+## Still held: 9 runs
+
+- Yonge Court (149, 156) and St. Patrick's Square (204), decisions pending.
+- Single cases:
+  - Meadpw Place (8, run 187): a City typo, and there's no road.
+  - Kingsley (p.a.) Avenue (10, runs 182, 232): no road of that name in Port
+    Arthur.
+  - Highway 11-17 (5, run 236).
+  - St. John Street (2, run 205).
+  - Burwood Drive and 9th Avenue (1 each, run 195; Fieldstone in 195 is done).
 
 ## History: the 42 runs held on 2026-12-18
 
