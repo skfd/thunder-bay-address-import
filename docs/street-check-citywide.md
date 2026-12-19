@@ -9,6 +9,11 @@ a one-off classifier that also reads the City's street network
 1,681 addresses on 100 street names have no OSM road of that name; 1,643 of
 them are approved without review, so review alone won't catch them.
 
+**Since 2026-12-18 (later the same day):** `Empire Avenue East`, `Redwood Avenue
+West`, `Parkway Drive West` and `Tarbutt Street South` are overrides to OSM's
+plain name (463 addresses re-matched); the per-run table below no longer lists
+them.
+
 ## What OSM has along the City's line for each name
 
 - **OSM_OTHER_NAME**: OSM has a road there under another name. Either a
@@ -32,7 +37,7 @@ The percentages are the share of the City's line within 12 m of each OSM way.
   Blaquier Avenue: 8  | Blaquier Street 90%; Matthews Street 10% | runs 226,227
   Brannan Lane: 5  | Brannon Lane 85%; Deepwood Drive 12%; 20th Sideroad 4% | runs 184,186
   Edith Avenue: 12  | Arnold Avenue 92%; Balsam Street 8% | runs 182
-  Empire Avenue East: 170  | Empire Avenue 90%; Kingsway 1%; (unnamed service w1084026167) 1% | runs 154,155,157,160
+  Empire Avenue East: 170  | Empire Avenue 90%; Kingsway 1%; (unnamed service w1084026167) 1% | runs 154,155,157,160 — override to OSM's plain name 2026-12-18
   Fieldstone Place: 12  | Fieldstone Street 83%; South Creek Street 17% | runs 195
   Fireweed Court: 16  | Fireweed Bay 88%; Sunflower Street 12% | runs 167,168
   Foothill Drive: 26  | Foothil Drive 97%; Mountain Road 3% | runs 187
@@ -48,9 +53,9 @@ The percentages are the share of the City's line within 12 m of each OSM way.
   Mount McRae Court: 7  | Mount McCrae Court 100% | runs 187
   Mount McRae Crescent: 21  | Mount McCrae Crescent 96%; Mount McCrae Court 2%; Thunder Road 2% | runs 187
   Oak Place: 6  | Oak Avenue 50%; (nothing) 50% | runs 202
-  Parkway Drive West: 65  | Parkway Drive 96%; James Street North 2%; Edward Street North 1% | runs 212,214,215
+  Parkway Drive West: 65  | Parkway Drive 96%; James Street North 2%; Edward Street North 1% | runs 212,214,215 — override to OSM's plain name 2026-12-18
   Raccoon Square: 5  | Porcupine Boulevard 33%; Lynx Crescent 33%; (unnamed service w1097663691) 33% | runs 194
-  Redwood Avenue West: 182  | Redwood Avenue 93%; Cambrian Crescent 1%; McMaster Street 1% | runs 214,215,218,219,220,222
+  Redwood Avenue West: 182  | Redwood Avenue 93%; Cambrian Crescent 1%; McMaster Street 1% | runs 214,215,218,219,220,222 — override to OSM's plain name 2026-12-18
   Riverview Drive West: 90  | Riverveiw Drive West 60%; Riverview Drive 32%; Edward Street North 3% | runs 212,213,216
   Ruby Court: 9  | Ruby Crescent 100% | runs 177
   Shipyard Drive: 8  | Shipyard Road 100% | runs 234
@@ -65,7 +70,7 @@ The percentages are the share of the City's line within 12 m of each OSM way.
   St. Paul Street: 17  | St Paul Street 79%; Van Norman Street 11%; Camelot Street 5% | runs 223
   St. Vincent Avenue: 8  | St Vincent Avenue 88%; Algoma Street North 12% | runs 205
   Tarbutt Street North: 1  | Tarbutt Street 77%; (nothing) 9%; (unnamed service w1335736965) 5% | runs 222
-  Tarbutt Street South: 46  | Tarbutt Street 86%; Frederica Street East 5%; Mary Street East 2% | runs 147,152,154,222
+  Tarbutt Street South: 46  | Tarbutt Street 86%; Frederica Street East 5%; Mary Street East 2% | runs 147,152,154,222 — override to OSM's plain name 2026-12-18
   Tuscany Court: 14  | Tuscany Drive 83%; (unnamed service w1096750342) 17% | runs 180
   Twin City Crossroad: 10  | Twin City Crossroads 99%; Hurtig Drive 1%; Oliver Road 0% | runs 165
   Whiskeyjack Crescent: 18  | Sandy Beach Road 99%; (unnamed residential w75166473) 1% | runs 161
@@ -158,20 +163,20 @@ OSM road has.
 | 144 | `westfort-nw-sw-nw` | 293 | 9 | 9 | Bowman Avenue, Machray Avenue, Pennington Avenue |
 | 145 | `westfort-nw-sw-ne-nw` | 420 | 8 |  |  |
 | 146 | `westfort-nw-sw-ne-ne` | 351 | 5 |  | Burr Street |
-| 147 | `westfort-nw-se` | 420 | 7 | 18 | Tarbutt Street South, Burr Street |
+| 147 | `westfort-nw-se` | 420 | 7 | 18 | Burr Street |
 | 148 | `westfort-nw-nw-sw` | 349 | 4 | 7 | Bowman Avenue, Machray Avenue, Pennington Avenue |
 | 149 | `westfort-nw-nw-ne` | 341 | 5 | 5 | Yonge Court |
 | 150 | `westfort-nw-ne-sw-sw` | 265 | 5 |  |  |
 | 151 | `westfort-nw-ne-sw-se` | 270 | 3 |  |  |
-| 152 | `westfort-nw-ne-se-sw` | 251 | 6 | 22 | Tarbutt Street South |
+| 152 | `westfort-nw-ne-se-sw` | 251 | 6 | 22 | |
 | 153 | `westfort-nw-ne-se-se` | 284 | 6 |  |  |
-| 154 | `westfort-nw-ne-se-nw` | 519 | 11 | 16 | Empire Avenue East, Tarbutt Street South |
-| 155 | `westfort-nw-ne-se-ne` | 252 | 2 |  | Empire Avenue East |
+| 154 | `westfort-nw-ne-se-nw` | 519 | 11 | 16 | |
+| 155 | `westfort-nw-ne-se-ne` | 252 | 2 |  | |
 | 156 | `westfort-nw-ne-nw-sw` | 412 | 10 |  | Yonge Court, Empire Avenue West |
-| 157 | `westfort-nw-ne-nw-se` | 350 | 8 |  | Empire Avenue East |
+| 157 | `westfort-nw-ne-nw-se` | 350 | 8 |  | |
 | 158 | `westfort-nw-ne-nw-nw` | 381 | 4 |  |  |
 | 159 | `westfort-nw-ne-ne-se` | 350 | 7 |  |  |
-| 160 | `westfort-ne-sw-nw` | 493 | 9 | 8 | Empire Avenue East |
+| 160 | `westfort-ne-sw-nw` | 493 | 9 | 8 | |
 | 161 | `westfort-ne-se` | 352 | 10 | 46 | Grand Point Road, Whiskeyjack Crescent, 110th Avenue, Point Place, Kingsley Avenue, 107th Street, 108th Street, 109th Street, 110th Street, 111th Street, 112th Street, 113th Street, 114th Street, 115th Street, Horace Street, Roy Street, Terence Street |
 | 162 | `westfort-ne-nw-sw-sw` | 304 | 4 |  |  |
 | 163 | `westfort-ne-nw-sw-nw` | 292 | 3 |  |  |
@@ -223,17 +228,17 @@ OSM road has.
 | 209 | `red-river-ne-ne-sw` | 461 | 11 |  |  |
 | 210 | `red-river-ne-ne-se` | 320 | 8 |  |  |
 | 211 | `red-river-ne-ne-nw` | 466 | 8 | 10 |  |
-| 212 | `northwood-sw-sw` | 330 | 12 |  | Parkway Drive West, Riverview Drive West |
+| 212 | `northwood-sw-sw` | 330 | 12 |  | Riverview Drive West |
 | 213 | `northwood-sw-se-ne` | 530 | 14 |  | Riverview Drive West |
-| 214 | `northwood-sw-nw-ne` | 609 | 13 |  | Parkway Drive West, Redwood Avenue West |
-| 215 | `northwood-sw-ne` | 473 | 5 |  | Parkway Drive West, Redwood Avenue West |
+| 214 | `northwood-sw-nw-ne` | 609 | 13 |  | |
+| 215 | `northwood-sw-ne` | 473 | 5 |  | |
 | 216 | `northwood-se-sw` | 466 | 12 |  | Riverview Drive West |
 | 217 | `northwood-se-nw` | 304 | 3 |  |  |
-| 218 | `northwood-nw-sw` | 312 | 4 |  | Redwood Avenue West, Ryerson Place |
-| 219 | `northwood-nw-se-sw` | 429 | 6 |  | Redwood Avenue West |
-| 220 | `northwood-nw-se-ne` | 294 | 8 |  | Redwood Avenue West |
+| 218 | `northwood-nw-sw` | 312 | 4 |  | Ryerson Place |
+| 219 | `northwood-nw-se-sw` | 429 | 6 |  | |
+| 220 | `northwood-nw-se-ne` | 294 | 8 |  | |
 | 221 | `northwood-nw-ne` | 393 | 10 | 1 |  |
-| 222 | `northwood-ne` | 716 | 19 | 11 | Redwood Avenue West, Tarbutt Street North, Tarbutt Street South |
+| 222 | `northwood-ne` | 716 | 19 | 11 | Tarbutt Street North |
 | 223 | `current-river-sw-sw-ne` | 565 | 9 |  | St. James Street, St. Paul Street |
 | 224 | `current-river-sw-se-nw-nw` | 436 | 11 |  | St. James Street |
 | 225 | `current-river-sw-se-nw-ne` | 267 | 3 | 4 |  |

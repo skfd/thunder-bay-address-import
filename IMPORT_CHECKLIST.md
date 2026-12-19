@@ -265,12 +265,30 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           2026-12-18 as `data/thunder-bay/josm/street-typos-2026-12-18.osm`
           (6 roads, plus `addr:street` on the 14 CanVec endpoints and 1
           building that carry the Riverveiw typo), to open in JOSM and upload
-          from `skfd`. JOSM's remote control was down, so it isn't loaded yet.
+          from `skfd`. Loaded in JOSM 2026-12-18 through remote control;
+          waiting for the mapper's review and upload. Run 212 is held only
+          for this.
         - Directions the City has and OSM's roads don't (Empire Avenue East
           170, Redwood Avenue West 182, Parkway Drive West 65, Tarbutt Street
           South 46): the CanVec range endpoints follow OSM's roads (Empire
           Avenue 58, Redwood Avenue 48 and 4 `West`, Parkway Drive 13, Tarbutt
-          Street 26). Not decided.
+          Street 26). **OSM's plain name, decided 2026-12-18.** Four overrides,
+          applied to the 463 addresses in runs 147, 152, 154, 155, 157, 160,
+          212, 214, 215, 218, 219, 220 and 222 with the engine's re-conflate
+          recipe (backup in `data/thunder-bay/pre-directions-2026-12-18/`).
+          Verdicts: 461 still missing, 2 now match an OSM address; review
+          unchanged (the same 15 spot checks, no decisions lost). The other
+          halves keep their direction: `Empire Avenue West` (3, on an unnamed
+          way; 234 exists on both halves) and `Redwood Avenue East` (OSM has
+          that road). `Tarbutt Street North` (1 address, run 222) was not
+          decided. The 5 CanVec endpoints tagged `Redwood Avenue West` carry
+          2609–2833, the City's Redwood Avenue East numbers: a CanVec error,
+          not fixed.
+        - Ready after the direction fix (names all in OSM, nothing over 150
+          m): add runs 155, 157, 214, 215, 219, 220 to the 30, and 212 once
+          the typo rename is uploaded. Names now fine but some far addresses:
+          152, 154, 160. Still held for other names: 147 (Burr Street), 218
+          (Ryerson Place), 222 (Tarbutt Street North).
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address

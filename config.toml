@@ -107,6 +107,16 @@ unit = "number-after-hyphen"
 "ST. VINCENT AVE" = "St Vincent Avenue"
 # Case only, like MacDonell.
 "MACDOUGALL ST" = "MacDougall Street"
+# A direction OSM's roads don't carry: OSM's plain name wins (decided by the
+# mapper 2026-12-18). The CanVec range endpoints say the same. The other halves
+# keep their direction, so no two addresses merge: EMPIRE AVE W (3 addresses on
+# an unnamed way; 234 exists on both halves) and REDWOOD AVE E (OSM has
+# Redwood Avenue East). TARBUTT ST N (1 address, 300) was not part of the
+# decision.
+"EMPIRE AVE E" = "Empire Avenue"
+"REDWOOD AVE W" = "Redwood Avenue"
+"PARKWAY DR W" = "Parkway Drive"
+"TARBUTT ST S" = "Tarbutt Street"
 
 [units]
 # Only the 14 Caribou Cres rows carry a unit. Sequential 1..5 at door spacing,
