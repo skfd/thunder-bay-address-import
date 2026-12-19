@@ -310,7 +310,7 @@ All of it went out the same night, 2026-11-08, rather than spread over days.
           Crossroads, Shipyard Road, Blaquier Street, Greengate Circle and
           Meadow Place. The mapper fixed Fieldstone, Brannan, Fortuna, Greengate
           and Oak in OSM and uploaded Yonge Court and the St. Patrick's Square
-          node. 14 addresses skipped with `skip-for-now` notes. No run held.
+          node. 13 addresses skipped with `skip-for-now` notes. No run held.
         - OSM since the 12-16 extract, whole city bbox (checked 2026-12-18): 7
           changesets, no address edited in Thunder Bay. Only `skfd`'s four
           street edits, and three `#mapyourgrid` changesets whose address
