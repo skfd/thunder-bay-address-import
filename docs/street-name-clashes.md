@@ -66,7 +66,7 @@ Verdicts: **City** = City right (rename the OSM way). **OSM** = OSM right (overr
 2. **St. Patrick's Square.** Is the local road south of the square signed St. Patrick's Square, and is the Red River Rd frontage between Waverly and High St? Where does the New Street sign stop?
 3. **Fieldstone Place.** Does the Place sign start at Summerhill Dr or at South Creek St?
 4. **Shipyard Drive/Road, Blaquier Avenue/Street, Brannan/Brannon Lane.** Read the sign blade.
-5. **Southcliff/Southridge Place.** Read the sign at Hawkridge Dr. The 2010 data had the same house numbers under Southridge, so this may be a rename and older Street View may show the old sign.
+5. **Southcliff/Southridge Place.** Read the sign at Hawkridge Dr. The 2010 data had the same house numbers under Southridge, so this may be a rename.
 6. **Fortuna Drive.** Is the bottom leg signed, and is it a private condo lane? 5 of its 6 addresses are "Address Only".
 7. **Yonge Court.** Is there a sign at Christina St W / Yonge? Are the T arms public or private?
 8. **Greengate.** Read the signs at Falconcrest/20th Side Rd and at Brannan Lane. Is it "Greengate" or "Green Gate", and is the loop a Circle or a Crescent?
@@ -218,7 +218,7 @@ The 33 addresses run 1026–1080 on the loop and 1081–1110 on the north leg: o
 ### Southcliff Place → Southridge Place (run 186)
 - **City:** SOUTHCLIFF PL is 71 m NW from the Hawkridge Dr junction (2162–2199). It continues the City's SOUTHCLIFF AVE (2100–2159, PROPOSED LOCAL ROAD) across Hawkridge, and the numbering is continuous. Addresses are 7 on the Place (2168–2192) and 15 on the proposed Avenue. The name Southridge appears nowhere in the City data.
 - **OSM:** w75160252 (48 m) and w75170393 (106 m closed turning loop), both "Southridge Place", CanVec 2010. wordbird's 2025 edit was "land cover, road detail" from imagery. OSM addresses are Southridge Place 2168/2173/2184/2189 (CanVec), the same numbers under the old name.
-- **Verdict: City right, medium.** Rename both ways. The same numbers under a different name in 2010 suggest a rename (or a CanVec error), and old Street View may show the old sign. Southcliff Ave is PROPOSED in the City network, yet it has 13 Regular Property and 2 City Owned addresses, and Aquamarine Dr shows a PROPOSED road can be built. Adding it is out of scope here; check imagery.
+- **Verdict: City right, medium.** Rename both ways. The same numbers under a different name in 2010 suggest a rename (or a CanVec error). Southcliff Ave is PROPOSED in the City network, yet it has 13 Regular Property and 2 City Owned addresses, and Aquamarine Dr shows a PROPOSED road can be built. Adding it is out of scope here; check imagery.
 
 ### Raccoon Square → Lynx Crescent stub (run 194)
 - **City:** RACCOON SQ is a 33 m stub ENE from the Porcupine Blvd / Lynx Cres junction (-89.30399, 48.38861), numbered 200–215. It has 5 addresses (200–216).

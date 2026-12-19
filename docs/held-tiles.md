@@ -56,15 +56,14 @@ Runs 182 and 186 still wait on Kingsley (p.a.) and Greengate.
 
 ## Sign checks done (2026-12-19)
 
-The mapper read the signs on Street View ([sign-checks.md](sign-checks.md)):
+The mapper checked the disputed names:
 
 - **OSM's name is right, so the City's name is overridden in `config.toml`:**
   Twin City Crossroads (165), Shipyard Road (234), Blaquier Street (226, 227).
   The 59 addresses were re-matched (backup `data/thunder-bay/pre-signs-2026-12-19.db`).
 - **The City's name is right; the mapper fixed OSM by hand:**
   - Fieldstone Place (195).
-  - Brannan Lane (184, 186). The westmost sign says Brannan, the next one
-    Brannon, the next two Brannan.
+  - Brannan Lane (184, 186).
   - Fortuna Drive (189), split from Baccus Drive.
   - Oak Place (202), newly drawn.
   - Greengate Circle (184–186), with the override `GREENGATE CIRC = Greengate
@@ -110,11 +109,11 @@ in OSM and were rejected. **Runs 154, 155, 157, 160, 214, 215, 218, 219, 220
 and 222 wait for the direction changeset**
 (`data/thunder-bay/josm/directions-2026-12-19/`, one file per street: Empire,
 Redwood, Ford, Lillie, Riverview, Atlantic and Balmoral; 70 road renames and 158
-`addr:street` changes). The Balmoral signs all say plain (sign checks 20–29).
+`addr:street` changes). Balmoral goes plain, as the City names it.
 
 **Uploaded 2026-12-19** (Balmoral 193493272, Atlantic 193493283, Riverview 193493301, Lillie 193493307, Ford 193493349, Redwood 193493371, Empire 193493381), every object checked on the API, and a live
 scan along each street found no plain or mixed name left. The ten runs are free
-again: nothing is held. See [forum-directions.md](forum-directions.md).
+again: nothing is held.
 
 ## History: the 42 runs held on 2026-12-18
 

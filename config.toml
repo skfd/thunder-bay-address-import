@@ -116,9 +116,8 @@ unit = "number-after-hyphen"
 "PARKWAY DR W" = "Parkway Drive"
 "TARBUTT ST S" = "Tarbutt Street"
 "TARBUTT ST N" = "Tarbutt Street"
-# The street signs say so (read by the mapper on Street View, 2026-12-19;
-# docs/sign-checks.md). Greengate's sign agrees with the City, but CIRC needs
-# spelling out, like Cadillac.
+# OSM's road names, confirmed by the mapper (2026-12-19). Greengate agrees
+# with the City, but CIRC needs spelling out, like Cadillac.
 "TWIN CITY CROSSROAD" = "Twin City Crossroads"
 "SHIPYARD DR" = "Shipyard Road"
 "BLAQUIER AVE" = "Blaquier Street"

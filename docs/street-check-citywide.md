@@ -17,7 +17,7 @@ them.
 **Since 2026-12-19:** Empire Avenue East and Redwood Avenue West are back to the
 City's names (both halves of a split street carry the direction, or neither);
 OSM's plain halves get renamed in the direction changeset. Parkway Drive and
-Tarbutt Street stay plain. See [forum-directions.md](forum-directions.md).
+Tarbutt Street stay plain.
 
 ## What OSM has along the City's line for each name
 
